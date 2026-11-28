@@ -234,3 +234,9 @@ html.ready .hero-scene{animation:fadein 1.4s ease .2s both}
 .hero-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.93) 26%,rgba(255,255,255,.55) 42%,rgba(255,255,255,0) 60%)}
 #hero .wrap{position:relative;z-index:3}
 @media (max-width:900px){#hero{padding-bottom:300px}.hero-scene::after{background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.9) 40%,rgba(255,255,255,0) 62%)}}
+
+.req{display:grid;gap:12px;margin-bottom:16px}.req label{display:block;font-size:12.5px;font-weight:700;letter-spacing:.3px;color:var(--mute)}
+.req input,.req select{display:block;width:100%;margin-top:6px;font:inherit;font-size:15px;font-weight:500;color:var(--ink);background:var(--tint);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;box-sizing:border-box}
+.req input:focus,.req select:focus{outline:none;border-color:var(--blue);background:#fff}.req .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.req .btn{justify-content:center;cursor:pointer;font-family:inherit}.rq-st{margin:0;font-size:13px;line-height:1.45;color:var(--mute)}.rq-st.ok{color:var(--teal)}.rq-st.bad{color:var(--warn);font-weight:600}
+@media (max-width:520px){.req .row{grid-template-columns:1fr}}
