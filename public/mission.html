@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mission · Project Q</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="index.html"><img src="img/lockup.svg" alt="Project Q"></a>
+  <div class="links"><a href="index.html#queen">The queen</a><a href="index.html#rehearse">Rehearsal</a><a href="index.html#control">Control room</a><a href="missions.html" style="color:var(--ink);font-weight:700">Missions</a><a href="index.html#drones">Your drones</a><a href="index.html#site">Your site</a><a href="about.html">About</a></div>
+  <a class="btn pri" href="index.html#site">See it on your site</a>
+</nav>
+
+<section class="mv" id="mv"><div class="wrap"><p class="cap">Loading the mission&hellip;</p></div></section>
+<script>
+var q=new URLSearchParams(location.search).get("m")||"";
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+function mmss(t){return Math.floor(t/60)+":"+("0"+Math.floor(t%60)).slice(-2)}
+fetch("missions.json").then(r=>r.json()).then(function(D){
+  var m=D.missions.find(function(x){return x.id===q}); var root=document.getElementById("mv");
+  if(!m){root.innerHTML='<div class="wrap" style="padding-top:150px"><h2>That mission is not here.</h2><p class="lead"><a href="missions.html">See all nine missions</a></p></div>';return}
+  document.title=m.title+" · Project Q";
+  var catName={estates:"Estates",plants:"Plants",logistics:"Logistics"}[m.cat];
+  var sib=D.missions.filter(function(x){return x.cat===m.cat});
+  var log=m.log.filter(function(e){return e.kind!=="Instruction"});
+  var ins=m.log.find(function(e){return e.kind==="Instruction"});
+  var shown=log.slice(0,14);
+  function row(e){return '<li class="ev k-'+e.kind.toLowerCase().replace(/[^a-z]/g,"")+'" data-t="'+e.t+'"><button class="evt" title="Jump the video to this moment">'+mmss(e.t)+'</button><div><span class="ek">'+esc(e.kind)+'</span><b>'+esc(e.title)+'</b>'+(e.why?'<span class="ew">'+esc(e.why)+'</span>':'')+'</div></li>'}
+  root.innerHTML='<div class="wrap"><div class="crumb"><a href="missions.html">Missions</a> &rsaquo; <a href="missions.html#'+m.cat+'">'+catName+'</a> &rsaquo; '+m.id+'</div>'+
+  '<div class="mt"><h1>'+esc(m.title)+'</h1><span class="lvl '+m.level.toLowerCase()+'">'+m.level+'</span></div>'+
+  '<p class="lead" style="margin-top:12px">'+esc(m.blurb)+'</p><div class="scen"><span>You are watching</span><b>'+esc(m.scen)+'</b><em class="'+(m.held?'ok':'bad')+'">'+(m.held?'she handled it \u2713':'this one she does not yet pass \u2717')+'</em></div><div class="mfacts big">'+m.facts+'</div>'+
+  '<div class="frame vid"><div class="fbar"><i></i><i></i><i></i><span>Project Q · '+catName+' · '+m.id+' · '+esc(m.title)+' · Watch</span></div>'+
+  '<video id="v" controls playsinline preload="metadata" poster="'+m.poster+'" src="'+m.video+'"></video></div>'+
+  '<p class="cap">A real replay from the Project Q simulator, recorded at '+m.speed+' speed. The camera changes as it goes: wide, chase, top, wide. Press play, then click any time in her log below to jump to that moment.</p>'+
+  '<ol class="notes four"><li><b>The land</b>3D terrain, buildings and the drones. The hill height is stretched so slopes show.</li><li><b>Right now</b>What the queen is deciding at this moment, with her reason.</li><li><b>The plan</b>Progress, and everything she has done so far, newest first.</li><li><b>The controls</b>Speed, camera and playhead. Chase follows one drone.</li></ol>'+
+  (ins?'<div class="job"><span>The job she was given</span><b>'+esc(ins.title)+'</b><em>'+esc(ins.why||"")+'</em></div>':'')+
+  '<div class="mcols"><div><h2 style="font-size:clamp(28px,3.4vw,42px);letter-spacing:-1.2px">Her decisions, with the reasons.</h2><p class="cap" style="margin-top:10px">From the simulator\u2019s own log, in order. Click a time to watch it.</p><ul class="evs" id="evs">'+shown.map(row).join("")+'</ul>'+(log.length>shown.length?'<button class="btn sec" id="more">Show all '+log.length+' entries</button>':'')+'</div>'+
+  '<aside class="outcome"><span>How it ended</span>'+m.outcome.map(function(l,i){return i===0?'<b>'+esc(l)+'</b>':'<p>'+esc(l)+'</p>'}).join("")+'<div class="oh'+(m.held?'':' bad')+'">'+(m.held?'This scenario: handled \u2713':'This scenario: not passed \u2717. Shown as it happened; the failures are listed in the logbook with what would fix them.')+'</div><div class="oh2">All rehearsals for this site: '+esc(m.hold)+'</div></aside></div>'+
+  '<div class="sibs"><h3>More '+catName.toLowerCase()+' missions</h3><div class="sibrow">'+sib.map(function(s){return '<a class="sib'+(s.id===m.id?' cur':'')+'" href="mission.html?m='+s.id+'"><span class="lvl '+s.level.toLowerCase()+'">'+s.level+'</span><b>'+esc(s.title)+'</b></a>'}).join("")+'</div></div>'+
+  '<p class="cap">Training mission in a simulator. The site is invented, the engine is real, and no aircraft has flown this plan yet.</p></div>';
+  var v=document.getElementById("v"), sp=m.speedx;
+  root.addEventListener("click",function(ev){var b=ev.target.closest(".evt");if(b){var t=+b.parentNode.dataset.t;v.currentTime=Math.max(0,t/sp-0.5);v.play();v.scrollIntoView({behavior:"smooth",block:"center"})}});
+  var more=document.getElementById("more");if(more)more.onclick=function(){document.getElementById("evs").innerHTML=log.map(row).join("");more.remove()};
+});
+</script>
+<footer><div class="wrap"><div><img src="img/mark.svg" alt="">Project Q · a queen-led drone fleet</div><div>© 2026 Project Q · everything shown is simulated</div></div></footer>
+</body>
+</html>

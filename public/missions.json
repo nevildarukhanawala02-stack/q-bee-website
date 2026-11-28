@@ -1,0 +1,1850 @@
+{
+ "missions": [
+  {
+   "id": "E-02",
+   "cat": "estates",
+   "level": "Easy",
+   "title": "Small farmhouse",
+   "blurb": "Small, open and quiet: the fence is short and everything is in view.",
+   "facts": "8.64 ha · 6 buildings · 4 zones · 10 drones",
+   "hold": "5 of 5 rehearsals hold",
+   "speed": "16×",
+   "speedx": 16.0,
+   "scen": "Night intruder heads for the main house",
+   "held": true,
+   "video": "vid/E-02.mp4",
+   "poster": "vid/E-02.jpg",
+   "outcome": [
+    "Stopped before they got there",
+    "seen 0:07 after the climb, by D8",
+    "made sure it was a person at 10:14",
+    "the guard had them at 11:46",
+    "out of sight 0 s on the way",
+    "The threat that matters most on every site, in the hour the cameras see least."
+   ],
+   "chip": "A night intruder heads for the main house",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Keep watch over the property: patrol, charge in turn and look into anything odd.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 0,
+     "title": "D2 (night), D5 (night), D8 (night), D3 (thermal) go out to the four quarters",
+     "why": "the four best cameras for this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 9,
+     "title": "D5 (night) to find out what the moving shape is",
+     "why": "193 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 9,
+     "title": "D6 (thermal, 139 Wh) to take over the North-east quarter",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 34,
+     "title": "D5 lands on the Barn pad to charge",
+     "why": "it is at 88%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 515,
+     "title": "D5 (night, 138 Wh) to take over the South-west quarter",
+     "why": "D3 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 539,
+     "title": "D3 lands on the House hangar to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 600,
+     "title": "D8 to make sure what the intruder is",
+     "why": "170 m away, the nearest drone that can see at this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 600,
+     "title": "D1 (day, 139 Wh) to take over the South-east quarter",
+     "why": "its drone has been sent after the intruder"
+    },
+    {
+     "kind": "Decision",
+     "t": 614,
+     "title": "call the guard",
+     "why": "a drone has made sure it is a person; they set off in 30 s"
+    },
+    {
+     "kind": "Decision",
+     "t": 625,
+     "title": "D5 (night) to find out what the moving shape is",
+     "why": "65 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 625,
+     "title": "D4 (day, 138 Wh) to take over the South-west quarter",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 637,
+     "title": "D5 lands on the Planned pad 1 to charge",
+     "why": "it is at 84%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 704,
+     "title": "call the police",
+     "why": "the guard has not caught the intruder 90 s after being called; they reach the gate in about 7 min"
+    }
+   ],
+   "dur": 49
+  },
+  {
+   "id": "E-01",
+   "cat": "estates",
+   "level": "Medium",
+   "title": "Estate with a drive, fields and a woodlot",
+   "blurb": "One weak spot in the fence, a woodlot that hides people, and animals that cross the same ground.",
+   "facts": "20.16 ha · 5 buildings · 4 zones · 10 drones",
+   "hold": "5 of 5 rehearsals hold",
+   "speed": "16×",
+   "speedx": 16.0,
+   "scen": "The same intruder at dawn, in fog",
+   "held": true,
+   "video": "vid/E-01.mp4",
+   "poster": "vid/E-01.jpg",
+   "outcome": [
+    "Stopped, in fog",
+    "seen 0:22 after the climb, by D2",
+    "made sure it was a person at 10:23",
+    "the guard had them at 12:26",
+    "out of sight 106 s on the way",
+    "the queen sent 3 thermal, 1 night-vision and 1 day drones to take over a zone",
+    "Fog on about 25% of mornings. This is the case that breaks a fleet of day cameras."
+   ],
+   "chip": "The same intruder at dawn, in fog",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Keep watch over the property: patrol, charge in turn and look into anything odd.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 0,
+     "title": "D3 (thermal), D6 (thermal), D2 (night), D5 (night) go out to the four quarters",
+     "why": "the four best cameras for this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 30,
+     "title": "D6 (thermal) to find out what the moving shape is",
+     "why": "298 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 30,
+     "title": "D8 (night, 139 Wh) to take over the North-east quarter",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Decision",
+     "t": 56,
+     "title": "D3 (thermal) to find out what the moving shape is",
+     "why": "115 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 56,
+     "title": "D1 (day, 139 Wh) to take over the North-west quarter",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 63,
+     "title": "D6 lands on the Planned pad 3 to charge",
+     "why": "it is at 86%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 75,
+     "title": "D3 lands on the House hangar to charge",
+     "why": "it is at 62%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 600,
+     "title": "D2 to make sure what the intruder is",
+     "why": "271 m away, the nearest drone that can see at this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 600,
+     "title": "D3 (thermal, 138 Wh) to take over the South-east quarter",
+     "why": "its drone has been sent after the intruder"
+    },
+    {
+     "kind": "Decision",
+     "t": 623,
+     "title": "call the guard",
+     "why": "a drone has made sure it is a person; they set off in 30 s"
+    },
+    {
+     "kind": "Decision",
+     "t": 632,
+     "title": "D3 (thermal) to find out what the moving shape is",
+     "why": "505 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 632,
+     "title": "D6 (thermal, 138 Wh) to take over the South-east quarter",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 682,
+     "title": "D3 lands on the House hangar to charge",
+     "why": "it is at 85%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 713,
+     "title": "call the police",
+     "why": "the guard has not caught the intruder 90 s after being called; they reach the gate in about 7 min"
+    },
+    {
+     "kind": "Decision",
+     "t": 725,
+     "title": "D6 (thermal) to find out what the moving shape is",
+     "why": "89 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 725,
+     "title": "D3 (thermal, 135 Wh) to take over the South-east quarter",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 739,
+     "title": "D6 lands on the Outhouse pad to charge",
+     "why": "it is at 84%, and goes back out when it is full or needed"
+    }
+   ],
+   "dur": 51
+  },
+  {
+   "id": "E-04",
+   "cat": "estates",
+   "level": "Hard",
+   "title": "Coastal estate with a lake and a tree belt",
+   "blurb": "Trees all round hide walkers, two low hills hide the ground behind them, a public road runs along the fence and fog rolls in.",
+   "facts": "22.8 ha · 8 buildings · 4 zones · 10 drones",
+   "hold": "5 of 5 rehearsals hold",
+   "speed": "60×",
+   "speedx": 60.0,
+   "scen": "Power cut for an hour and a half",
+   "held": true,
+   "video": "vid/E-04.mp4",
+   "poster": "vid/E-04.jpg",
+   "outcome": [
+    "A power cut for an hour and a half",
+    "The two riskiest zones stayed watched (South-east 78%, North-east 73.8%); the plan rides out 30 minutes with every zone",
+    "overall 74.4% of the zones watched through the 90 minutes, longest gap 4970 s",
+    "every zone stays watched for a cut of up to about 30 minutes; beyond that the pads need backup power or the site loses cover",
+    "0 drones lost",
+    "The pads cannot charge. The drones in the air fly on what they have, and the queen decides which zones to keep."
+   ],
+   "chip": "A power cut for an hour and a half",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Keep watch over the property: patrol, charge in turn and look into anything odd.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 0,
+     "title": "D2 (night), D5 (night), D8 (night), D3 (thermal) go out to the four quarters",
+     "why": "the four best cameras for this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 512,
+     "title": "D6 (thermal, 139 Wh) to take over the South-west quarter",
+     "why": "D3 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 539,
+     "title": "D3 lands on the Planned pad 2 to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 793,
+     "title": "D1 (day, 139 Wh) to take over the North-west quarter",
+     "why": "D2 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 826,
+     "title": "D2 lands on the Planned pad 1 to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 995,
+     "title": "D4 (day, 138 Wh) to take over the North-east quarter",
+     "why": "D5 is at 60 Wh"
+    },
+    {
+     "kind": "Decision",
+     "t": 1013,
+     "title": "D7 (day, 139 Wh) to take over the South-east quarter",
+     "why": "D8 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 1040,
+     "title": "D8 lands on the Barn pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 1046,
+     "title": "D5 lands on the Outhouse pad to charge",
+     "why": "it is at 36%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1459,
+     "title": "D2 (night, 121 Wh) to take over the South-west quarter",
+     "why": "D6 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 1492,
+     "title": "D6 lands on the Planned pad 3 to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1900,
+     "title": "D5 (night, 138 Wh) to take over the North-west quarter",
+     "why": "D1 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 1937,
+     "title": "D1 lands on the Planned pad 2 to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2047,
+     "title": "D8 (night, 138 Wh) to take over the North-east quarter",
+     "why": "D4 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 2089,
+     "title": "D4 lands on the Outhouse pad to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2094,
+     "title": "D3 (thermal, 138 Wh) to take over the South-east quarter",
+     "why": "D7 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 2128,
+     "title": "D7 lands on the Planned pad 4 to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2260,
+     "title": "D6 (thermal, 134 Wh) to take over the South-west quarter",
+     "why": "D2 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 2301,
+     "title": "D2 lands on the Planned pad 4 to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2928,
+     "title": "D2 (night, 119 Wh) to take over the North-west quarter",
+     "why": "D5 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 2974,
+     "title": "D5 lands on the House hangar to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 3011,
+     "title": "D1 (day, 138 Wh) to take over the South-east quarter",
+     "why": "D3 is at 60 Wh"
+    },
+    {
+     "kind": "Decision",
+     "t": 3033,
+     "title": "D4 (day, 138 Wh) to take over the North-east quarter",
+     "why": "D8 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 3051,
+     "title": "D8 lands on the Outhouse pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 3062,
+     "title": "D3 lands on the Barn pad to charge",
+     "why": "it is at 36%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 3147,
+     "title": "D7 (day, 138 Wh) to take over the South-west quarter",
+     "why": "D6 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 3168,
+     "title": "D6 lands on the Planned pad 4 to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    }
+   ],
+   "dur": 109
+  },
+  {
+   "id": "P-02",
+   "cat": "plants",
+   "level": "Easy",
+   "title": "Small blending plant",
+   "blurb": "Small and dry; few places for a leak to start and short flights everywhere.",
+   "facts": "8.64 ha · 16 buildings · 4 zones · 10 drones",
+   "hold": "7 of 7 rehearsals hold",
+   "speed": "16×",
+   "speedx": 16.0,
+   "scen": "Gas leak at the outlet valve of tank 2, wind south-west",
+   "held": true,
+   "video": "vid/P-02.mp4",
+   "poster": "vid/P-02.jpg",
+   "outcome": [
+    "Fails if she confirms first ( reached before the order); holds when she calls at once",
+    "alarm at 5:03, raised by D6",
+    "confirmed at 5:35",
+    "control room told at 5:03",
+    "Control room reached at 5:35, told 32 s before; Warehouse and loading bay reached at 5:59, told 56 s before",
+    "0 drone-seconds in the plume",
+    "the price: a false alarm turns out the fire team and moves 0 buildings for nothing",
+    "The site where the local wind most often carries it to people (0.62 occupied buildings on average over the wind rose), with the wind in its worst usual direction."
+   ],
+   "chip": "A gas leak at the outlet valve of tank 2, wind south-west",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Keep watch over the property: patrol, charge in turn and look into anything odd.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 0,
+     "title": "D1 (day), D4 (day), D7 (day), D3 (thermal) go out to the four zones",
+     "why": "the four best cameras for this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 180,
+     "title": "D6 (thermal, 139 Wh) to inspect 8 machines",
+     "why": "a round is due every 15 min, and it is the best-charged thermal drone on a pad, with another still ready for a change of guard"
+    },
+    {
+     "kind": "Decision",
+     "t": 241,
+     "title": "D6 to take a closer look at Feed pump 2",
+     "why": "it reads 19 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 256,
+     "title": "leave Feed pump 2 alone",
+     "why": "from close up it reads only 1 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Decision",
+     "t": 264,
+     "title": "D6 to take a closer look at Feed pump 1",
+     "why": "it reads 17 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 267,
+     "title": "D4 (day) to find out what the moving shape is",
+     "why": "93 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 267,
+     "title": "D2 (night, 138 Wh) to take over the Warehouse and yard zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Decision",
+     "t": 279,
+     "title": "leave Feed pump 1 alone",
+     "why": "from close up it reads only 1 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Charge",
+     "t": 279,
+     "title": "D4 lands on the Bay pad to charge",
+     "why": "it is at 42%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 286,
+     "title": "D6 to take a closer look at Tank farm transfer pump",
+     "why": "it reads 19 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 301,
+     "title": "leave Tank farm transfer pump alone",
+     "why": "from close up it reads only 0 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Decision",
+     "t": 303,
+     "title": "tell the control room: gas alarm near the outlet valve of tank 2",
+     "why": "D6 smells gas at the edge of a cloud while on patrol; a drone is going to look"
+    },
+    {
+     "kind": "Decision",
+     "t": 303,
+     "title": "call the fire team to the outlet valve of tank 2",
+     "why": "the response is set to call first and confirm after"
+    },
+    {
+     "kind": "Decision",
+     "t": 303,
+     "title": "control room to shut the valve on the line",
+     "why": "the response is set to call first and confirm after"
+    },
+    {
+     "kind": "Decision",
+     "t": 303,
+     "title": "evacuate Control room, Warehouse and loading bay to the east assembly point",
+     "why": "the response is set to call first and confirm after; they lie downwind, and the assembly point is upwind of the gas cloud"
+    },
+    {
+     "kind": "Decision",
+     "t": 303,
+     "title": "D5 (night, 139 Wh) to watch the leak from upwind",
+     "why": "to make sure what it is and to give a live view of the gas cloud from 45 m on the upwind side, where it is safe"
+    },
+    {
+     "kind": "Decision",
+     "t": 303,
+     "title": "D6 breaks off the inspection round",
+     "why": "a gas or fire alarm is open and every drone is needed for it"
+    },
+    {
+     "kind": "Decision",
+     "t": 310,
+     "title": "D3 keeps clear of the gas cloud in the Tank farm and utilities zone",
+     "why": "its patrol path runs into the cloud, and a drone must not fly through a leak that may burn"
+    },
+    {
+     "kind": "Charge",
+     "t": 311,
+     "title": "D6 lands on the Bay pad to charge",
+     "why": "it is at 82%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 326,
+     "title": "D1 keeps clear of the gas cloud in the Front offices and gate zone",
+     "why": "its patrol path runs into the cloud, and a drone must not fly through a leak that may burn"
+    },
+    {
+     "kind": "Decision",
+     "t": 346,
+     "title": "D7 keeps clear of the gas cloud in the Process area zone",
+     "why": "its patrol path runs into the cloud, and a drone must not fly through a leak that may burn"
+    },
+    {
+     "kind": "Decision",
+     "t": 360,
+     "title": "D2 keeps clear of the gas cloud in the Warehouse and yard zone",
+     "why": "its patrol path runs into the cloud, and a drone must not fly through a leak that may burn"
+    },
+    {
+     "kind": "Decision",
+     "t": 490,
+     "title": "all clear at the outlet valve of tank 2",
+     "why": "the gas cloud has gone and the source is stopped"
+    },
+    {
+     "kind": "Charge",
+     "t": 497,
+     "title": "D5 lands on the Tank farm pad to charge",
+     "why": "it is at 79%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 500,
+     "title": "D6 (thermal, 138 Wh) to take over the Tank farm and utilities zone",
+     "why": "D3 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 523,
+     "title": "D3 lands on the Tank farm pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 658,
+     "title": "D2 (night) to find out what the moving shape is",
+     "why": "90 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 658,
+     "title": "D5 (night, 138 Wh) to take over the Warehouse and yard zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 673,
+     "title": "D2 lands on the Bay pad to charge",
+     "why": "it is at 69%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1080,
+     "title": "D3 (thermal, 114 Wh) to inspect 8 machines",
+     "why": "a round is due every 15 min, and it is the best-charged thermal drone on a pad, with another still ready for a change of guard"
+    },
+    {
+     "kind": "Decision",
+     "t": 1084,
+     "title": "D4 (day, 138 Wh) to take over the Front offices and gate zone",
+     "why": "D1 is at 60 Wh"
+    },
+    {
+     "kind": "Decision",
+     "t": 1091,
+     "title": "D2 (night, 138 Wh) to take over the Process area zone",
+     "why": "D7 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 1108,
+     "title": "D1 lands on the Bay pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 1118,
+     "title": "D7 lands on the Process pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1168,
+     "title": "D3 to take a closer look at Boiler feed motor",
+     "why": "it reads 22 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 1183,
+     "title": "leave Boiler feed motor alone",
+     "why": "from close up it reads only 1 K above normal; the heat from above was steam venting at the boiler house"
+    },
+    {
+     "kind": "Charge",
+     "t": 1190,
+     "title": "D3 lands on the Process pad to charge",
+     "why": "it is at 67%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1441,
+     "title": "D3 (thermal, 128 Wh) to take over the Tank farm and utilities zone",
+     "why": "D6 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 1471,
+     "title": "D6 lands on the Tank farm pad to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1474,
+     "title": "D4 (day) to find out what the moving shape is",
+     "why": "99 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 1474,
+     "title": "D8 (night, 139 Wh) to take over the Front offices and gate zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 1485,
+     "title": "D4 lands on the Bay pad to charge",
+     "why": "it is at 71%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1684,
+     "title": "D1 (day, 116 Wh) to take over the Warehouse and yard zone",
+     "why": "D5 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 1698,
+     "title": "D5 lands on the Bay pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1969,
+     "title": "D8 (night) to find out what the moving shape is",
+     "why": "101 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 1969,
+     "title": "D4 (day, 138 Wh) to take over the Front offices and gate zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Decision",
+     "t": 1980,
+     "title": "D6 (thermal, 108 Wh) to inspect 8 machines",
+     "why": "a round is due every 15 min, and it is the best-charged thermal drone on a pad, with another still ready for a change of guard"
+    },
+    {
+     "kind": "Charge",
+     "t": 1985,
+     "title": "D8 lands on the Bay pad to charge",
+     "why": "it is at 65%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2018,
+     "title": "D4 (day) to find out what the moving shape is",
+     "why": "101 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 2018,
+     "title": "D7 (day, 138 Wh) to take over the Front offices and gate zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 2032,
+     "title": "D4 lands on the Bay pad to charge",
+     "why": "it is at 87%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 2074,
+     "title": "D6 lands on the Process pad to charge",
+     "why": "it is at 64%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2121,
+     "title": "D4 (day, 138 Wh) to take over the Process area zone",
+     "why": "D2 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 2135,
+     "title": "D2 lands on the Process pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2262,
+     "title": "D6 (thermal, 118 Wh) to take over the Tank farm and utilities zone",
+     "why": "D3 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 2286,
+     "title": "D3 lands on the Tank farm pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2338,
+     "title": "D1 (day) to find out what the moving shape is",
+     "why": "93 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 2338,
+     "title": "D5 (night, 123 Wh) to take over the Warehouse and yard zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 2348,
+     "title": "D1 lands on the Warehouse pad to charge",
+     "why": "it is at 45%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2692,
+     "title": "D4 (day) to find out what the moving shape is",
+     "why": "103 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 2692,
+     "title": "D2 (night, 115 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 2706,
+     "title": "D4 lands on the Process pad to charge",
+     "why": "it is at 63%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2880,
+     "title": "D3 (thermal, 117 Wh) to inspect 8 machines",
+     "why": "a round is due every 15 min, and it is the best-charged thermal drone on a pad, with another still ready for a change of guard"
+    },
+    {
+     "kind": "Decision",
+     "t": 2892,
+     "title": "D3 to take a closer look at Cooling tower 1 fan bearing",
+     "why": "it reads 25 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 2907,
+     "title": "leave Cooling tower 1 fan bearing alone",
+     "why": "from close up it reads only 1 K above normal; the heat from above was steam from cooling tower 1"
+    },
+    {
+     "kind": "Decision",
+     "t": 2921,
+     "title": "D3 to take a closer look at Feed pump 2",
+     "why": "it reads 19 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 2936,
+     "title": "leave Feed pump 2 alone",
+     "why": "from close up it reads only 0 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Decision",
+     "t": 2944,
+     "title": "D3 to take a closer look at Feed pump 1",
+     "why": "it reads 19 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 2959,
+     "title": "leave Feed pump 1 alone",
+     "why": "from close up it reads only 0 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Decision",
+     "t": 2963,
+     "title": "D1 (day, 130 Wh) to take over the Tank farm and utilities zone",
+     "why": "D6 is at 60 Wh"
+    },
+    {
+     "kind": "Decision",
+     "t": 2966,
+     "title": "D3 to take a closer look at Tank farm transfer pump",
+     "why": "it reads 17 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 2981,
+     "title": "leave Tank farm transfer pump alone",
+     "why": "from close up it reads only 0 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Charge",
+     "t": 2984,
+     "title": "D6 lands on the Bay pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    }
+   ],
+   "dur": 192
+  },
+  {
+   "id": "P-03",
+   "cat": "plants",
+   "level": "Medium",
+   "title": "Coastal terminal, gate on the east",
+   "blurb": "Fog on most mornings and a gate on the other side from the first plant, so the pads and shifts change.",
+   "facts": "17.68 ha · 20 buildings · 5 zones · 12 drones",
+   "hold": "6 of 7 rehearsals hold",
+   "speed": "16×",
+   "speedx": 16.0,
+   "scen": "The same intruder at dawn, in fog",
+   "held": true,
+   "video": "vid/P-03.mp4",
+   "poster": "vid/P-03.jpg",
+   "outcome": [
+    "Stopped, in fog",
+    "seen 0:14 after the climb, by D6",
+    "made sure it was a person at 10:16",
+    "the guard had them at 11:46",
+    "out of sight 54 s on the way",
+    "the queen sent 1 thermal, 1 night-vision and 2 day drones to take over a zone",
+    "Fog on about 30% of mornings. This is the case that breaks a fleet of day cameras."
+   ],
+   "chip": "The same intruder at dawn, in fog",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Keep watch over the property: patrol, charge in turn and look into anything odd.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 0,
+     "title": "D3 (thermal), D6 (thermal), D9 (thermal), D2 (night), D5 (night) go out to the four zones",
+     "why": "the four best cameras for this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 93,
+     "title": "D8 (night, 139 Wh) to take over the Tank farm and utilities zone",
+     "why": "D5 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 116,
+     "title": "D5 lands on the Planned pad 4 to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 132,
+     "title": "D6 (thermal) to find out what the moving shape is",
+     "why": "29 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 132,
+     "title": "D1 (day, 139 Wh) to take over the Warehouse and yard zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 139,
+     "title": "D6 lands on the Process pad to charge",
+     "why": "it is at 82%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 180,
+     "title": "D6 (thermal, 131 Wh) to inspect 9 machines",
+     "why": "a round is due every 15 min, and it is the best-charged thermal drone on a pad, with another still ready for a change of guard"
+    },
+    {
+     "kind": "Charge",
+     "t": 293,
+     "title": "D6 lands on the Tank farm pad to charge",
+     "why": "it is at 78%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 509,
+     "title": "D6 (thermal, 138 Wh) to take over the Front offices and gate zone",
+     "why": "D3 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 558,
+     "title": "D3 lands on the Planned pad 1 to charge",
+     "why": "it is at 36%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 600,
+     "title": "D6 to make sure what the intruder is",
+     "why": "188 m away, the nearest drone that can see at this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 600,
+     "title": "D4 (day, 138 Wh) to take over the Front offices and gate zone",
+     "why": "its drone has been sent after the intruder"
+    },
+    {
+     "kind": "Decision",
+     "t": 616,
+     "title": "call the guard",
+     "why": "a drone has made sure it is a person; they set off in 30 s"
+    },
+    {
+     "kind": "Decision",
+     "t": 706,
+     "title": "call the police",
+     "why": "the guard has not caught the intruder 90 s after being called; they reach the gate in about 7 min"
+    }
+   ],
+   "dur": 49
+  },
+  {
+   "id": "P-01",
+   "cat": "plants",
+   "level": "Hard",
+   "title": "Process plant with a tank farm",
+   "blurb": "A leak at the process hall reaches people within seconds, steam and glare look like hot machines, and staff and trucks look like strangers.",
+   "facts": "20.16 ha · 23 buildings · 4 zones · 10 drones",
+   "hold": "6 of 7 rehearsals hold",
+   "speed": "16×",
+   "speedx": 16.0,
+   "scen": "Gas leak at a flange on the process hall, wind west",
+   "held": false,
+   "video": "vid/P-01.mp4",
+   "poster": "vid/P-01.jpg",
+   "outcome": [
+    "Process hall reached 15 s after the leak starts, faster than any alarm can be raised",
+    "alarm at 5:20, raised by a fixed detector",
+    "confirmed at 5:53",
+    "control room told at 5:20",
+    "Control room reached at 5:59, told 39 s before; Process hall reached at 5:15, told too late",
+    "2 drone-seconds in the plume",
+    "a detector takes about 20 s to respond, so even one right beside the source cannot beat that",
+    "the fix has to be physical: keep people out of the buildings nearest this source, move the source, or add ventilation or a gas barrier; no fleet plan can change how fast a cloud crosses 30 m",
+    "The site where the local wind most often carries it to people (0.9 occupied buildings on average over the wind rose), with the wind in its worst usual direction."
+   ],
+   "chip": "A gas leak at a flange on the process hall, wind west",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Keep watch over the property: patrol, charge in turn and look into anything odd.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 0,
+     "title": "D1 (day), D4 (day), D7 (day), D3 (thermal) go out to the four zones",
+     "why": "the four best cameras for this hour"
+    },
+    {
+     "kind": "Decision",
+     "t": 49,
+     "title": "D4 (day) to find out what the moving shape is",
+     "why": "102 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 49,
+     "title": "D6 (thermal, 139 Wh) to take over the Warehouse and yard zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 57,
+     "title": "D4 lands on the Warehouse pad to charge",
+     "why": "it is at 52%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 146,
+     "title": "D7 (day) to find out what the moving shape is",
+     "why": "98 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 146,
+     "title": "D2 (night, 135 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Decision",
+     "t": 154,
+     "title": "D1 (day) to find out what the moving shape is",
+     "why": "126 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 154,
+     "title": "D5 (night, 139 Wh) to take over the Front offices and gate zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 157,
+     "title": "D7 lands on the Warehouse pad to charge",
+     "why": "it is at 83%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 180,
+     "title": "the inspection round waits",
+     "why": "every thermal drone is out on watch; it starts when one comes back to a pad"
+    },
+    {
+     "kind": "Charge",
+     "t": 284,
+     "title": "D1 lands on the Process pad to charge",
+     "why": "it is at 77%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 320,
+     "title": "tell the control room: gas alarm near a flange on the process hall",
+     "why": "a fixed detector reached by the gas cloud alarms; a drone is going to look"
+    },
+    {
+     "kind": "Decision",
+     "t": 320,
+     "title": "call the fire team to a flange on the process hall",
+     "why": "the response is set to call first and confirm after"
+    },
+    {
+     "kind": "Decision",
+     "t": 320,
+     "title": "control room to shut the valve on the line",
+     "why": "the response is set to call first and confirm after"
+    },
+    {
+     "kind": "Decision",
+     "t": 320,
+     "title": "evacuate Control room, Process hall to the east assembly point",
+     "why": "the response is set to call first and confirm after; they lie downwind, and the assembly point is upwind of the gas cloud"
+    },
+    {
+     "kind": "Decision",
+     "t": 320,
+     "title": "D8 (night, 139 Wh) to watch the leak from upwind",
+     "why": "to make sure what it is and to give a live view of the gas cloud from 45 m on the upwind side, where it is safe"
+    },
+    {
+     "kind": "Decision",
+     "t": 360,
+     "title": "D6 keeps clear of the gas cloud in the Warehouse and yard zone",
+     "why": "its patrol path runs into the cloud, and a drone must not fly through a leak that may burn"
+    },
+    {
+     "kind": "Decision",
+     "t": 387,
+     "title": "D5 keeps clear of the gas cloud in the Front offices and gate zone",
+     "why": "its patrol path runs into the cloud, and a drone must not fly through a leak that may burn"
+    },
+    {
+     "kind": "Decision",
+     "t": 419,
+     "title": "D2 keeps clear of the gas cloud in the Process area zone",
+     "why": "its patrol path runs into the cloud, and a drone must not fly through a leak that may burn"
+    },
+    {
+     "kind": "Decision",
+     "t": 507,
+     "title": "all clear at a flange on the process hall",
+     "why": "the gas cloud has gone and the source is stopped"
+    },
+    {
+     "kind": "Decision",
+     "t": 515,
+     "title": "D1 (day, 138 Wh) to take over the Tank farm and utilities zone",
+     "why": "D3 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 516,
+     "title": "D8 lands on the Tank farm pad to charge",
+     "why": "it is at 79%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 564,
+     "title": "D3 lands on the Tank farm pad to charge",
+     "why": "it is at 36%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 567,
+     "title": "D3 (thermal, 56 Wh) to inspect 9 machines",
+     "why": "a round is due every 15 min, and it is the best-charged thermal drone on a pad, with another still ready for a change of guard"
+    },
+    {
+     "kind": "Decision",
+     "t": 609,
+     "title": "D3 to take a closer look at Tank farm transfer pump",
+     "why": "it reads 18 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 624,
+     "title": "leave Tank farm transfer pump alone",
+     "why": "from close up it reads only 0 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Decision",
+     "t": 688,
+     "title": "D2 (night) to find out what the moving shape is",
+     "why": "136 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 688,
+     "title": "D4 (day, 138 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Decision",
+     "t": 694,
+     "title": "D3 to take a closer look at Boiler feed motor",
+     "why": "it reads 20 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 709,
+     "title": "leave Boiler feed motor alone",
+     "why": "from close up it reads only 0 K above normal; the heat from above was hot exhaust from the boiler stack"
+    },
+    {
+     "kind": "Charge",
+     "t": 719,
+     "title": "D3 lands on the Tank farm pad to charge",
+     "why": "it is at 27%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 847,
+     "title": "D2 lands on the Tank farm pad to charge",
+     "why": "it is at 53%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 948,
+     "title": "D4 (day) to find out what the moving shape is",
+     "why": "103 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 948,
+     "title": "D7 (day, 138 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 956,
+     "title": "D4 lands on the Process pad to charge",
+     "why": "it is at 77%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 975,
+     "title": "D4 (day, 121 Wh) to take over the Warehouse and yard zone",
+     "why": "D6 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 989,
+     "title": "D6 lands on the Warehouse pad to charge",
+     "why": "it is at 38%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1035,
+     "title": "D4 (day) to find out what the moving shape is",
+     "why": "101 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 1035,
+     "title": "D8 (night, 138 Wh) to take over the Warehouse and yard zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 1053,
+     "title": "D4 lands on the Warehouse pad to charge",
+     "why": "it is at 75%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1072,
+     "title": "D1 (day) to find out what the moving shape is",
+     "why": "100 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 1072,
+     "title": "D4 (day, 117 Wh) to take over the Tank farm and utilities zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 1088,
+     "title": "D1 lands on the Tank farm pad to charge",
+     "why": "it is at 63%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1178,
+     "title": "D2 (night, 114 Wh) to take over the Front offices and gate zone",
+     "why": "D5 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 1221,
+     "title": "D5 lands on the Planned pad 1 to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1345,
+     "title": "D7 (day) to find out what the moving shape is",
+     "why": "104 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 1345,
+     "title": "D1 (day, 123 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 1355,
+     "title": "D7 lands on the Process pad to charge",
+     "why": "it is at 71%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1467,
+     "title": "D3 (thermal, 116 Wh) to inspect 9 machines",
+     "why": "a round is due every 15 min, and it is the best-charged thermal drone on a pad, with another still ready for a change of guard"
+    },
+    {
+     "kind": "Decision",
+     "t": 1509,
+     "title": "D3 to take a closer look at Tank farm transfer pump",
+     "why": "it reads 17 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 1524,
+     "title": "leave Tank farm transfer pump alone",
+     "why": "from close up it reads only 0 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Decision",
+     "t": 1586,
+     "title": "D1 (day) to find out what the moving shape is",
+     "why": "139 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 1586,
+     "title": "D7 (day, 132 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Decision",
+     "t": 1594,
+     "title": "D3 to take a closer look at Boiler feed motor",
+     "why": "it reads 19 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Charge",
+     "t": 1607,
+     "title": "D1 lands on the Process pad to charge",
+     "why": "it is at 67%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1609,
+     "title": "leave Boiler feed motor alone",
+     "why": "from close up it reads only 1 K above normal; the heat from above was steam venting at the boiler house"
+    },
+    {
+     "kind": "Charge",
+     "t": 1619,
+     "title": "D3 lands on the Tank farm pad to charge",
+     "why": "it is at 66%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 1880,
+     "title": "D1 (day, 131 Wh) to take over the Tank farm and utilities zone",
+     "why": "D4 is at 60 Wh"
+    },
+    {
+     "kind": "Decision",
+     "t": 1891,
+     "title": "D3 (thermal, 129 Wh) to take over the Front offices and gate zone",
+     "why": "D2 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 1928,
+     "title": "D4 lands on the Tank farm pad to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 1941,
+     "title": "D2 lands on the Planned pad 1 to charge",
+     "why": "it is at 36%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2062,
+     "title": "D6 (thermal, 138 Wh) to take over the Warehouse and yard zone",
+     "why": "D8 is at 60 Wh"
+    },
+    {
+     "kind": "Charge",
+     "t": 2092,
+     "title": "D8 lands on the Planned pad 2 to charge",
+     "why": "it is at 37%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2116,
+     "title": "D7 (day) to find out what the moving shape is",
+     "why": "105 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 2116,
+     "title": "D5 (night, 138 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 2127,
+     "title": "D7 lands on the Process pad to charge",
+     "why": "it is at 61%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2290,
+     "title": "D5 (night) to find out what the moving shape is",
+     "why": "120 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 2290,
+     "title": "D7 (day, 110 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Decision",
+     "t": 2367,
+     "title": "the inspection round waits",
+     "why": "every thermal drone is out on watch; it starts when one comes back to a pad"
+    },
+    {
+     "kind": "Charge",
+     "t": 2436,
+     "title": "D5 lands on the Process pad to charge",
+     "why": "it is at 74%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2437,
+     "title": "D3 (thermal) to find out what the moving shape is",
+     "why": "106 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 2437,
+     "title": "D5 (night, 114 Wh) to take over the Front offices and gate zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 2452,
+     "title": "D3 lands on the Bay pad to charge",
+     "why": "it is at 53%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2457,
+     "title": "the inspection round waits",
+     "why": "sending a thermal drone now would leave no charged drone ready for the next change of guard"
+    },
+    {
+     "kind": "Decision",
+     "t": 2487,
+     "title": "D3 (thermal, 86 Wh) to inspect 9 machines",
+     "why": "a round is due every 15 min, and it is the best-charged thermal drone on a pad, with another still ready for a change of guard"
+    },
+    {
+     "kind": "Decision",
+     "t": 2526,
+     "title": "D3 to take a closer look at Tank farm transfer pump",
+     "why": "it reads 18 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 2527,
+     "title": "D1 (day) to find out what the moving shape is",
+     "why": "99 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 2527,
+     "title": "D4 (day, 116 Wh) to take over the Tank farm and utilities zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Decision",
+     "t": 2541,
+     "title": "leave Tank farm transfer pump alone",
+     "why": "from close up it reads only 0 K above normal; the heat from above was sun glare off tank 3"
+    },
+    {
+     "kind": "Decision",
+     "t": 2558,
+     "title": "D3 to take a closer look at Boiler feed motor",
+     "why": "it reads 20 K above normal from up here, which could be a real fault or something that only looks hot (steam, exhaust, sun glare)"
+    },
+    {
+     "kind": "Decision",
+     "t": 2573,
+     "title": "leave Boiler feed motor alone",
+     "why": "from close up it reads only 1 K above normal; the heat from above was hot exhaust from the boiler stack"
+    },
+    {
+     "kind": "Charge",
+     "t": 2603,
+     "title": "D1 lands on the Tank farm pad to charge",
+     "why": "it is at 52%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 2650,
+     "title": "D3 lands on the Tank farm pad to charge",
+     "why": "it is at 45%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 2687,
+     "title": "D7 (day) to find out what the moving shape is",
+     "why": "104 m away and the nearest drone whose camera can see at this hour; a charged drone is ready to cover its quarter"
+    },
+    {
+     "kind": "Decision",
+     "t": 2687,
+     "title": "D2 (night, 131 Wh) to take over the Process area zone",
+     "why": "its drone has been sent to check something"
+    },
+    {
+     "kind": "Charge",
+     "t": 2697,
+     "title": "D7 lands on the Process pad to charge",
+     "why": "it is at 53%, and goes back out when it is full or needed"
+    }
+   ],
+   "dur": 192
+  },
+  {
+   "id": "L-01",
+   "cat": "logistics",
+   "level": "Easy",
+   "title": "Pick up three parcels",
+   "blurb": "Short flights and light loads: the queen only has to decide who goes first and when to charge.",
+   "facts": "7.92 ha · 3 loads · 1 carrier drones",
+   "hold": "4 of 4 rehearsals hold",
+   "speed": "4×",
+   "speedx": 4.0,
+   "scen": "The batch as asked: 3 loads",
+   "held": true,
+   "video": "vid/L-01.mp4",
+   "poster": "vid/L-01.jpg",
+   "outcome": [
+    "All 3 delivered in 2:54",
+    "3 of 3 loads delivered",
+    "the whole batch took 2:54 (limit 4:00)",
+    "0 drones lost",
+    "24 Wh put back into batteries",
+    "The job as the customer described it, on a calm afternoon."
+   ],
+   "chip": "The batch as asked: 3 loads",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Move 3 loads, finish within 4:00.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 10,
+     "title": "H1 take J1: Parcel 1 (2 kg), Shelf bay A to Loading truck",
+     "why": "an idle hauler with enough charge (139 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 63,
+     "title": "H1 take J2: Parcel 2 (2 kg), Shelf bay B to Loading truck",
+     "why": "an idle hauler with enough charge (131 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 113,
+     "title": "H1 take J3: Parcel 3 (2 kg), Shelf bay C to Loading truck",
+     "why": "an idle hauler with enough charge (124 Wh)"
+    },
+    {
+     "kind": "Charge",
+     "t": 181,
+     "title": "H1 lands on the Planned pad 1 to charge",
+     "why": "it is at 74%, and goes back out when it is full or needed"
+    }
+   ],
+   "dur": 51
+  },
+  {
+   "id": "L-03",
+   "cat": "logistics",
+   "level": "Medium",
+   "title": "Farm sacks into a truck",
+   "blurb": "Every sack needs two drones at the same moment, each with enough charge for the round trip.",
+   "facts": "14.4 ha · 4 loads · 2 carrier drones",
+   "hold": "4 of 4 rehearsals hold",
+   "speed": "4×",
+   "speedx": 4.0,
+   "scen": "The batch as asked: 4 loads",
+   "held": true,
+   "video": "vid/L-03.mp4",
+   "poster": "vid/L-03.jpg",
+   "outcome": [
+    "All 4 delivered in 4:03",
+    "4 of 4 loads delivered",
+    "the whole batch took 4:03 (limit 5:30)",
+    "0 drones lost",
+    "99 Wh put back into batteries",
+    "The job as the customer described it, on a calm afternoon."
+   ],
+   "chip": "The batch as asked: 4 loads",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Move 4 loads, finish within 5:30.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 20,
+     "title": "H2 and H1 take J1: Sack 1 (8 kg), Grain store A to Truck at the gate",
+     "why": "too heavy for one hauler, so both go together"
+    },
+    {
+     "kind": "Decision",
+     "t": 80,
+     "title": "H2 and H1 take J2: Sack 2 (8 kg), Grain store B to Truck at the gate",
+     "why": "too heavy for one hauler, so both go together"
+    },
+    {
+     "kind": "Decision",
+     "t": 135,
+     "title": "H2 and H1 take J3: Sack 3 (8 kg), Grain store A to Truck at the gate",
+     "why": "too heavy for one hauler, so both go together"
+    },
+    {
+     "kind": "Decision",
+     "t": 189,
+     "title": "H2 and H1 take J4: Sack 4 (8 kg), Grain store B to Truck at the gate",
+     "why": "too heavy for one hauler, so both go together"
+    },
+    {
+     "kind": "Charge",
+     "t": 254,
+     "title": "H1 lands on the Planned pad 1 to charge",
+     "why": "it is at 58%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 254,
+     "title": "H2 lands on the Planned pad 1 to charge",
+     "why": "it is at 58%, and goes back out when it is full or needed"
+    }
+   ],
+   "dur": 68
+  },
+  {
+   "id": "L-05",
+   "cat": "logistics",
+   "level": "Hard",
+   "title": "Big yard on a hillside",
+   "blurb": "Three-drone lifts, long uphill flights and ten other loads competing for the same batteries.",
+   "facts": "27.72 ha · 12 loads · 3 carrier drones",
+   "hold": "2 of 4 rehearsals hold",
+   "speed": "4×",
+   "speedx": 4.0,
+   "scen": "The batch as asked: 12 loads",
+   "held": true,
+   "video": "vid/L-05.mp4",
+   "poster": "vid/L-05.jpg",
+   "outcome": [
+    "All 12 delivered in 7:19",
+    "12 of 12 loads delivered",
+    "the whole batch took 7:19 (limit 8:40)",
+    "0 drones lost",
+    "146 Wh put back into batteries",
+    "The job as the customer described it, on a calm afternoon."
+   ],
+   "chip": "The batch as asked: 12 loads",
+   "log": [
+    {
+     "kind": "Instruction",
+     "t": 0,
+     "title": "Move 12 loads, finish within 8:40.",
+     "why": "This is the job she was given. She plans it, sends the drones out and changes the plan when something gets in the way."
+    },
+    {
+     "kind": "Decision",
+     "t": 10,
+     "title": "H3 take J1: Parcel 1 (3 kg), Shelf bay A to Loading truck",
+     "why": "an idle hauler with enough charge (139 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 16,
+     "title": "H2 take J2: Parcel 2 (3 kg), Shelf bay B to Loading truck",
+     "why": "an idle hauler with enough charge (139 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 22,
+     "title": "H1 take J3: Parcel 3 (3 kg), Shelf bay C to Loading truck",
+     "why": "an idle hauler with enough charge (139 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 83,
+     "title": "H3 take J4: Parcel 4 (3 kg), Shelf bay D to Loading truck",
+     "why": "an idle hauler with enough charge (126 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 87,
+     "title": "H2 take J5: Parcel 5 (3 kg), Shelf bay A to Loading truck",
+     "why": "an idle hauler with enough charge (125 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 96,
+     "title": "H1 take J6: Parcel 6 (3 kg), Shelf bay B to Loading truck",
+     "why": "an idle hauler with enough charge (125 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 150,
+     "title": "H2 take J7: Parcel 7 (3 kg), Shelf bay C to Loading truck",
+     "why": "an idle hauler with enough charge (113 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 158,
+     "title": "H3 take J8: Parcel 8 (3 kg), Shelf bay D to Loading truck",
+     "why": "an idle hauler with enough charge (112 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 168,
+     "title": "H1 take J9: Parcel 9 (3 kg), Shelf bay A to Loading truck",
+     "why": "an idle hauler with enough charge (111 Wh)"
+    },
+    {
+     "kind": "Decision",
+     "t": 219,
+     "title": "H2 take J10: Parcel 10 (3 kg), Shelf bay B to Loading truck",
+     "why": "an idle hauler with enough charge (99 Wh)"
+    },
+    {
+     "kind": "Charge",
+     "t": 239,
+     "title": "H1 lands on the Planned pad 4 to charge",
+     "why": "it is at 64%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 242,
+     "title": "H3 lands on the Planned pad 4 to charge",
+     "why": "it is at 63%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Decision",
+     "t": 291,
+     "title": "H2 and H1 and H3 take J11: Sack 1 (12 kg), Shelf bay A to Loading truck",
+     "why": "too heavy for one hauler, so both go together"
+    },
+    {
+     "kind": "Decision",
+     "t": 368,
+     "title": "H2 and H1 and H3 take J12: Sack 2 (12 kg), Shelf bay B to Loading truck",
+     "why": "too heavy for one hauler, so both go together"
+    },
+    {
+     "kind": "Charge",
+     "t": 448,
+     "title": "H1 lands on the Planned pad 4 to charge",
+     "why": "it is at 45%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 448,
+     "title": "H3 lands on the Planned pad 4 to charge",
+     "why": "it is at 44%, and goes back out when it is full or needed"
+    },
+    {
+     "kind": "Charge",
+     "t": 449,
+     "title": "H2 lands on the Planned pad 4 to charge",
+     "why": "it is at 33%, and goes back out when it is full or needed"
+    }
+   ],
+   "dur": 117
+  }
+ ]
+}

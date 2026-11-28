@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Missions · Project Q</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="index.html"><img src="img/lockup.svg" alt="Project Q"></a>
+  <div class="links"><a href="index.html#queen">The queen</a><a href="index.html#rehearse">Rehearsal</a><a href="index.html#control">Control room</a><a href="missions.html" style="color:var(--ink);font-weight:700">Missions</a><a href="index.html#drones">Your drones</a><a href="index.html#site">Your site</a><a href="about.html">About</a></div>
+  <a class="btn pri" href="index.html#site">See it on your site</a>
+</nav>
+
+<section class="mhero honey"><div class="wrap">
+  <div class="eyebrow">Nine missions</div>
+  <h1>Pick a mission. Watch the queen work.</h1>
+  <p class="lead">Three kinds of site, and for each an easy, a medium and a hard mission. Every one opens into the real control room: the full replay, the drones moving over the terrain, and the queen's own decisions with her reasons, as they happen.</p>
+</div></section>
+<div id="hub"></div>
+<section class="pad" style="padding-top:20px"><div class="wrap"><p class="cap" style="margin:0">Every mission here is a training mission in the Project Q simulator, replayed from the real engine. The sites are invented and nothing has been flown on a real aircraft yet.</p></div></section>
+<script>
+fetch("missions.json").then(r=>r.json()).then(function(D){
+  var cats=[["estates","Estates","Large properties, watched day and night.","Fences, woodlots, animals and the odd stranger."],["plants","Plants","Industrial sites that must never go unwatched.","Fog, glare, and a leak in the wrong place."],["logistics","Logistics","Drones that carry loads, on a schedule.","Yards, farms and campuses where the queen plans the flights and the batteries."]];
+  document.getElementById("hub").innerHTML=cats.map(function(c){var ms=D.missions.filter(function(m){return m.cat===c[0]});
+    return '<section class="pad mcat" id="'+c[0]+'"><div class="wrap"><div class="mchead"><div><div class="eyebrow">'+c[1]+'</div><h2>'+c[2]+'</h2></div><p class="lead" style="margin:0">'+c[3]+'</p></div><div class="mcards">'+ms.map(function(m){return '<a class="mcard" href="mission.html?m='+m.id+'"><div class="mpic"><img loading="lazy" src="'+m.poster+'" alt="'+m.title+', replay still"><span class="play">&#9654; Watch</span></div><div class="mbody"><div class="mtags"><span class="lvl '+m.level.toLowerCase()+'">'+m.level+'</span><span class="mid">'+m.id+'</span></div><h3>'+m.title+'</h3><p>'+m.blurb+'</p><div class="mscen"><b>Watch:</b> '+m.scen+'</div><div class="mfacts">'+m.facts+'</div></div></a>'}).join("")+'</div></div></section>'}).join("");
+});
+</script>
+<footer><div class="wrap"><div><img src="img/mark.svg" alt="">Project Q · a queen-led drone fleet</div><div>© 2026 Project Q · everything shown is simulated</div></div></footer>
+</body>
+</html>

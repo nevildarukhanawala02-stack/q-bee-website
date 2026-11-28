@@ -12,13 +12,13 @@
 <div id="pre"><canvas id="preCv" aria-label="Animated swarm of 57 drones forming the Project Q mark"></canvas><button id="skip">Skip</button><div class="ps"><b id="preSt">Waking the queen</b><div class="bar"><i id="preBar"></i></div></div></div>
 <nav>
   <a class="brand" href="index.html"><img src="img/lockup.svg" alt="Project Q"></a>
-  <div class="links"><a href="#queen">The queen</a><a href="#rehearse">Rehearsal</a><a href="#control">Control room</a><a href="#missions">Missions</a><a href="#drones">Your drones</a><a href="#site">Your site</a><a href="about.html">About</a></div>
+  <div class="links"><a href="#queen">The queen</a><a href="#rehearse">Rehearsal</a><a href="#control">Control room</a><a href="missions.html">Missions</a><a href="#drones">Your drones</a><a href="#site">Your site</a><a href="about.html">About</a></div>
   <a class="btn pri" href="#site">See it on your site</a>
 </nav>
 
 <!-- HERO -->
 <section id="hero" class="honey">
-  <div class="hero-mark"><img src="img/mark.svg" alt="Project Q: a queen and her fleet"></div>
+  <div class="hero-scene" aria-hidden="true"><canvas id="heroCv"></canvas></div>
   <div class="wrap">
     <div class="hero-copy">
       <div class="eyebrow">Fleet intelligence for large sites</div>
@@ -137,6 +137,7 @@
     <h2>Watch how each one is handled.</h2>
     <p class="lead">Real clips from the simulator, played at speed. Each mission has its own page with the full replay and every decision she made, with her reason.</p>
     <div class="mgrid" id="mgrid"></div>
+    <div style="margin-top:40px;display:flex;gap:16px;flex-wrap:wrap;align-items:center"><a class="btn pri" href="missions.html">Watch all nine missions in the control room &rarr;</a><span class="cap" style="margin:0">An easy, a medium and a hard mission for estates, plants and logistics.</span></div>
   </div>
 </section>
 
@@ -213,6 +214,7 @@
 <footer><div class="wrap"><div><img src="img/mark.svg" alt="">Project Q · a queen-led drone fleet</div><div>© 2026 Project Q</div></div></footer>
 
 <script src="hero.js"></script>
+<script src="scene.js"></script>
 <script>
 (() => {
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -338,7 +340,7 @@
         { k: "run", tag: "Logistics", title: "A hospital campus medicine run", text: "Eight light parcels from the pharmacy to three wards. Carrier drones go out and back, returning to charge between loads.", nums: [["8 of 8", "loads delivered"], ["4:22", "against a 7:00 limit"]], speed: 8 },
       ];
       const host = document.getElementById("mgrid");
-      host.innerHTML = M.map((m) => `<article class="mc"><div class="view"><canvas width="720" height="500" data-k="${m.k}"></canvas><span class="tag">${m.tag}</span><span class="clock">0:00</span></div><div class="body"><h3>${m.title}</h3><p>${m.text}</p><div class="nums">${m.nums.map((n) => `<div><b>${n[0]}</b><span>${n[1]}</span></div>`).join("")}</div><a class="more" href="#missions">Open this mission →</a></div></article>`).join("");
+      host.innerHTML = M.map((m) => `<article class="mc"><div class="view"><canvas width="720" height="500" data-k="${m.k}"></canvas><span class="tag">${m.tag}</span><span class="clock">0:00</span></div><div class="body"><h3>${m.title}</h3><p>${m.text}</p><div class="nums">${m.nums.map((n) => `<div><b>${n[0]}</b><span>${n[1]}</span></div>`).join("")}</div><a class="more" href="missions.html">Watch all nine missions →</a></div></article>`).join("");
       host.querySelectorAll("canvas").forEach((cv, i) => {
         const m = M[i], sc = D[m.k], { c, W, H } = setup(cv), clk = cv.parentElement.querySelector(".clock"); let on = false, t0 = performance.now();
         const frame = (now) => {
@@ -356,6 +358,7 @@
 })();
 
 (function(){var im=document.getElementById("crimg");document.querySelectorAll(".cams button").forEach(function(b){b.onclick=function(){document.querySelectorAll(".cams button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");im.src="img/cr-"+b.dataset.c+".jpg"}});["wide","side","top"].forEach(function(n){new Image().src="img/cr-"+n+".jpg"})})();
+try{QScene.hero(document.getElementById("heroCv"))}catch(e){}
 </script>
 </body>
 </html>
