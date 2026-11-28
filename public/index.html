@@ -9,10 +9,11 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="pre"><canvas id="preCv" aria-label="Animated swarm of 57 drones forming the Project Q mark"></canvas><button id="skip">Skip</button><div class="ps"><b id="preSt">Waking the queen</b><div class="bar"><i id="preBar"></i></div></div></div>
+<div id="pre"><canvas id="preCv" aria-label="Animated swarm of 57 drones forming the Project Q mark"></canvas><button id="skip">Skip</button><div class="ps"><div class="pw">Project Q</div><b id="preSt">Waking the queen</b><div class="bar"><i id="preBar"></i></div></div></div>
 <nav>
   <a class="brand" href="index.html"><img src="img/lockup.svg" alt="Project Q"></a>
   <div class="links"><a href="#queen">The queen</a><a href="#rehearse">Rehearsal</a><a href="#control">Control room</a><a href="missions.html">Missions</a><a href="#drones">Your drones</a><a href="#site">Your site</a><a href="about.html">About</a></div>
+  <button id="snd" class="snd" type="button" aria-pressed="false" title="Theme music, off by default"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sound off</span></button>
   <a class="btn pri" href="#site">See it on your site</a>
 </nav>
 
@@ -376,5 +377,6 @@ if(!loc.value.trim()){st.textContent="Please type the coordinates or the place f
 var c=parse(loc.value);st.className="rq-st ok";st.textContent=(c?"Got it: "+c[0].toFixed(5)+"\u00b0, "+c[1].toFixed(5)+"\u00b0. ":"")+"Your email app should open with the request ready. If it does not, write to "+E+" with the location and kind of site.";
 window.location.href=url()});})();
 </script>
+<script src="audio.js"></script>
 </body>
 </html>

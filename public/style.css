@@ -240,3 +240,15 @@ html.ready .hero-scene{animation:fadein 1.4s ease .2s both}
 .req input:focus,.req select:focus{outline:none;border-color:var(--blue);background:#fff}.req .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .req .btn{justify-content:center;cursor:pointer;font-family:inherit}.rq-st{margin:0;font-size:13px;line-height:1.45;color:var(--mute)}.rq-st.ok{color:var(--teal)}.rq-st.bad{color:var(--warn);font-weight:600}
 @media (max-width:520px){.req .row{grid-template-columns:1fr}}
+
+.snd{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:13.5px;font-weight:600;color:var(--mute);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;margin-right:12px;transition:border-color .2s,color .2s}
+.snd:hover{border-color:var(--blue);color:var(--ink)}.snd.on{color:#fff;background:var(--blue);border-color:var(--blue)}
+.snd .w{display:none}.snd .x{display:block}.snd.on .w{display:block}.snd.on .x{display:none}
+.snd[data-state="playing"] svg{animation:sndp 1.4s ease-in-out infinite}@keyframes sndp{50%{transform:scale(1.18)}}
+nav{gap:10px}nav .links{margin-left:auto}nav .btn.pri{flex:none}
+@media (max-width:1180px){.snd span{display:none}.snd{padding:9px 11px;margin-right:8px}}
+@media (prefers-reduced-motion:reduce){.snd[data-state="playing"] svg{animation:none}}
+nav{justify-content:flex-start}nav .links{margin:0 auto}
+
+#pre .ps{bottom:10vh}#pre .ps .pw{font-weight:800;font-size:clamp(28px,5.2vw,56px);letter-spacing:-.04em;color:var(--ink);margin-bottom:8px}
+#pre .ps b{color:var(--mute);letter-spacing:2.5px}
