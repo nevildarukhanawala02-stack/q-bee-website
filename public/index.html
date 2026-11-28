@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Q: your drones, run as one fleet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="pre"><canvas id="preCv" aria-label="Animated swarm of 57 drones forming the Project Q mark"></canvas><button id="skip">Skip</button><div class="ps"><b id="preSt">Waking the queen</b><div class="bar"><i id="preBar"></i></div></div></div>
+<nav>
+  <a class="brand" href="index.html"><img src="img/lockup.svg" alt="Project Q"></a>
+  <div class="links"><a href="#queen">The queen</a><a href="#rehearse">Rehearsal</a><a href="#missions">Missions</a><a href="#drones">Your drones</a><a href="#site">Your site</a><a href="about.html">About</a></div>
+  <a class="btn pri" href="#site">See it on your site</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="honey">
+  <div class="hero-mark"><img src="img/mark.svg" alt="Project Q: a queen and her fleet"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow">Fleet intelligence for large sites</div>
+      <h1>Your drones, run as <em>one fleet.</em></h1>
+      <p class="tag">Decided before launch. Decided again in the air.</p>
+      <p class="lead">The queen plans, rehearses and directs a fleet of drones across your site, so every zone stays watched, whatever the night throws at it.</p>
+      <div class="hero-cta"><a class="btn pri" href="#queen">Watch her work ↓</a><a class="btn sec" href="#site">See it on your site</a></div>
+      <p class="hero-note">Everything on this page is a simulated rehearsal.</p>
+    </div>
+  </div>
+</section>
+<section class="promises honey"><div class="wrap">
+  <div><b>Rehearsed before it flies</b>Intruders, fog, gas leaks, power cuts, overheating machines.</div>
+  <div><b>Built to direct the drones you have</b>She gives orders. Each drone's own autopilot keeps flying.</div>
+  <div><b>A human pilot always wins</b>Take over at any moment. The drone obeys you, not her.</div>
+</div></section>
+
+<!-- QUEEN -->
+<section id="queen">
+  <div class="stick">
+    <div class="ghost" data-p="0.2" style="left:-2vw;top:4vh">THE QUEEN</div>
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <div class="eyebrow">Watch her work</div>
+          <h2>She keeps every zone watched.</h2>
+          <div class="steps" id="steps">
+            <div class="step"><h3>Every second, she reads the whole fleet.</h3><p>Who is charged, who is running low, who is where, and which zone each drone holds. Eight drones on watch for four zones, and the rest ready on their pads.</p></div>
+            <div class="step"><h3>One drone is running low. She doesn't wait.</h3><p>D2 is down to about 42% on the north-west zone. Before it has to leave, she sends a fully charged drone, D1, from the hangar.</p></div>
+            <div class="step"><h3>The zone changes hands. It never goes dark.</h3><p>D1 arrives and takes over the north-west zone. At no moment during the handover is that zone left without a drone watching it.</p></div>
+            <div class="step"><h3>The tired drone goes to charge.</h3><p>D2 flies to a pad her plan put there, and charges. D1 holds the zone. In the 90 minutes this clip comes from, she made 21 handovers and every zone was watched 99.8% of the time.</p></div>
+          </div>
+          <div class="dots" id="dots"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div>
+          <div class="stage">
+            <canvas id="stage" width="1040" height="760"></canvas>
+            <div class="hud"><span>NIGHT · <b id="clock">21:00</b></span><span id="hudzone">Zones watched: 4 of 4</span></div>
+            <div class="readout"><div>D2 · leaving<b id="b2">42%</b><div class="bar"><i id="bb2" style="width:42%"></i></div></div><div>D1 · relieving<b id="b1">100%</b><div class="bar"><i id="bb1" style="width:100%"></i></div></div></div>
+          </div>
+          <p class="clipnote">A real clip from a simulated estate at night. Scroll to play it. The colour of each zone shows which drone holds it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REHEARSE -->
+<section id="rehearse" class="light pad">
+  <div class="ghost" data-p="0.25" style="right:-4vw;top:40px;-webkit-text-stroke-color:rgba(36,87,245,.08)">REHEARSE</div>
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Before anyone flies</div><h2>She rehearses it before it flies.</h2></div>
+      <p class="lead" style="margin:0">Intruders in fog, a gas leak, a power cut, an overheating machine. She tests the plan against all of them. When one fails, she changes the plan and runs it again.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+    <div class="bigstats">
+      <div class="bs"><b>28</b><span>different sites planned and rehearsed: estates, plants and logistics yards, in coast, desert, hill and monsoon climates.</span></div>
+      <div class="bs"><b>135<s>/154</s></b><span>rehearsals passed across all 28. The failures are listed openly, with what would fix them.</span></div>
+      <div class="bs"><b><s>81%</s>95%</b><span>of cases she had never seen passed, before and after she trained on her own failures.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSIONS -->
+<section id="missions" class="pad">
+  <div class="wrap">
+    <div class="eyebrow">Three missions</div>
+    <h2>Watch how each one is handled.</h2>
+    <p class="lead">Real clips from the simulator, played at speed. Each mission has its own page with the full replay and every decision she made, with her reason.</p>
+    <div class="mgrid" id="mgrid"></div>
+  </div>
+</section>
+
+<!-- DRONES -->
+<section id="drones" class="light pad">
+  <div class="wrap">
+    <div class="eyebrow">Built around your fleet</div>
+    <h2>She directs. Your drones fly.</h2>
+    <p class="lead">Each drone's own autopilot keeps flying, with every failsafe it already has. She gives mission-level orders through a small adapter, one per drone type.</p>
+    <div class="cols">
+      <div class="dcol"><h3>What she tells a drone</h3><ul><li>Take off and climb to a height</li><li>Go to a point, at a speed</li><li>Patrol a route, or hold a zone</li><li>Take over a zone from another drone</li><li>Carry a load from here to there</li><li>Return to a pad and land</li></ul></div>
+      <div class="dcol"><h3>What she reads back</h3><ul><li>Position, speed and height</li><li>Battery, per drone</li><li>Flight mode, and whether it is armed</li><li>GPS and link quality</li><li>What it is carrying</li><li>Warnings: low battery, wind, link lost</li></ul></div>
+      <div class="dcol key"><h3>What stays with you</h3><ul><li>The autopilot and every failsafe on it</li><li>The pilot's controller: the drone obeys the pilot over the queen</li><li>A geofence and minimum height, checked before every order</li><li>A log of every order and reason, so a flight can be replayed</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- SITE -->
+<section id="site" class="light pad" style="padding-top:0">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="eyebrow">Your site</div>
+        <h2>Try it on your site.</h2>
+        <p class="lead">Type where it is, mark the boundary on a satellite picture, and she plans and rehearses it in seconds.</p>
+        <div class="flow">
+          <div><b>1</b>Type the coordinates of your site.</div>
+          <div><b>2</b>See it from above, true to scale.</div>
+          <div><b>3</b>Mark the boundary, the gate and the buildings.</div>
+          <div><b>4</b>She plans the fleet, rehearses it, and shows the plan on your map.</div>
+        </div>
+        <div style="margin-top:34px"><a class="btn pri" href="#close">Rehearse my site</a></div>
+      </div>
+      <div class="mock">
+        <div class="in"><div>19.9704312, 72.72</div><span>Show site</span></div>
+        <svg viewBox="0 0 560 360" role="img" aria-label="An example site with the plan drawn on it">
+          <rect width="560" height="360" fill="#dfe9dc"/>
+          <g opacity=".55"><path d="M0 40H560M0 120H560M0 200H560M0 280H560M70 0V360M210 0V360M350 0V360M490 0V360" stroke="#fff" stroke-width="1.5"/></g>
+          <rect x="60" y="40" width="440" height="290" fill="none" stroke="#ffd34d" stroke-width="3"/>
+          <g fill="#2457F5" fill-opacity=".14" stroke="#2457F5" stroke-width="2" stroke-dasharray="7 5"><rect x="74" y="54" width="206" height="128"/><rect x="286" y="54" width="200" height="128"/><rect x="74" y="188" width="206" height="128"/><rect x="286" y="188" width="200" height="128"/></g>
+          <rect x="250" y="168" width="64" height="34" fill="#c9b79c" stroke="#7d6a4d" stroke-width="2"/><rect x="380" y="72" width="44" height="28" fill="#a4503f"/><rect x="130" y="250" width="30" height="20" fill="#8e8e8e"/>
+          <g fill="#0b7a75" stroke="#fff" stroke-width="2"><circle cx="74" cy="54" r="8"/><circle cx="283" cy="54" r="8"/><circle cx="486" cy="150" r="8"/><circle cx="283" cy="202" r="8"/><circle cx="74" cy="316" r="8"/><circle cx="360" cy="316" r="8"/></g>
+          <circle cx="500" cy="150" r="7" fill="#e5484d" stroke="#fff" stroke-width="2"/>
+          <rect x="16" y="330" width="80" height="4" fill="#fff"/><text x="16" y="324" font-size="11" font-weight="700" fill="#fff" stroke="#0b0f1a" stroke-width="3" paint-order="stroke">100 m</text>
+        </svg>
+        <div class="verdict"><b>The plan holds</b><p>8 watch drones and 2 haulers on 6 pads hold 4 zones at 98.4% over a night with fog. 5 of 5 rehearsals passed.</p></div>
+        <small>Illustration of an example site near Dahanu. Yellow is the boundary, dashed blue the patrol zones, green dots the charging pads, red the weak spot she assumed.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="light pad honey"><div class="wrap">
+  <div class="eyebrow">The team</div><h2>An aviator and an AI builder.</h2>
+  <div class="tgrid">
+    <a class="tp" href="about.html#rohinton"><img src="img/rohinton.jpg" alt="Wing Commander Rohinton J. Darukhanawala (Retd.)"><div><b>Wing Commander Rohinton J. Darukhanawala (Retd.)</b><span>Flight and safety</span><p>Air Force, Air India and years as a flying and simulator instructor. He brings the judgement on when a drone should fly, hold or land.</p></div></a>
+    <a class="tp" href="about.html#nevil"><img src="img/nevil.jpg" alt="Nevil Darukhanawala"><div><b>Nevil Darukhanawala</b><span>The queen</span><p>Builds the AI framework behind every decision she makes. Twenty-six years building businesses in Mumbai, with a focus on making AI do real work.</p></div></a>
+  </div>
+  <p style="margin-top:28px"><a class="btn sec" href="about.html">Read the full story →</a></p>
+</div></section>
+
+<!-- CLOSE -->
+<section id="close" class="pad" style="padding-bottom:90px">
+  <div class="wrap">
+    <div id="closeLogo" class="biglogo"><img src="img/mark.svg" alt="" style="width:100%;height:100%"></div>
+    <div class="eyebrow">Next</div>
+    <h2>Let's rehearse your site.</h2>
+    <p class="lead">Tell us where it is and what it must never lose sight of. We'll show you the plan she would fly, and every reason behind it.</p>
+    <div style="margin-top:36px"><a class="btn pri" href="#close">[Contact details: name · email · phone]</a></div>
+    <p class="honest">What you saw here is a set of simulated rehearsals, run in our simulator, and a plan flown on simulated autopilot software. The next step is a pilot on real drones, with a safety pilot in command, so we can compare every real flight with what the simulator predicted.</p>
+  </div>
+</section>
+<footer><div class="wrap"><div><img src="img/mark.svg" alt="">Project Q · a queen-led drone fleet</div><div>© 2026 Project Q</div></div></footer>
+
+<script src="hero.js"></script>
+<script>
+(() => {
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const PAL = ["#2A3F9E", "#7A4DE0", "#0B8F70", "#E07B00", "#D6336C", "#0A8FB5", "#5C940D", "#B8860B"];
+  const SENS = { day: "#161F5C", night: "#4560CC", thermal: "#E07B00" };
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let DATA = null;
+
+  /* ---------- drawing ---------- */
+  function fit(w, W, H, pad) {
+    const B = w.bounds, s = Math.min((W - 2 * pad) / (B.x1 - B.x0), (H - 2 * pad) / (B.y1 - B.y0));
+    const ox = (W - s * (B.x1 - B.x0)) / 2, oy = (H - s * (B.y1 - B.y0)) / 2;
+    return { s, X: (x) => ox + (x - B.x0) * s, Y: (y) => oy + (B.y1 - y) * s };
+  }
+  function frameAt(F, t) {
+    let lo = 0, hi = F.length - 1;
+    if (t <= F[0].t) return { a: F[0], b: F[0], f: 0 };
+    if (t >= F[hi].t) return { a: F[hi], b: F[hi], f: 0 };
+    while (hi - lo > 1) { const m = (lo + hi) >> 1; if (F[m].t <= t) lo = m; else hi = m; }
+    return { a: F[lo], b: F[hi], f: (t - F[lo].t) / (F[hi].t - F[lo].t) };
+  }
+  function quad(ctx, x, y, r, col, alpha) {
+    ctx.save(); ctx.globalAlpha = alpha; ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = Math.max(1.2, r * .28);
+    ctx.beginPath(); ctx.moveTo(x - r, y - r); ctx.lineTo(x + r, y + r); ctx.moveTo(x + r, y - r); ctx.lineTo(x - r, y + r); ctx.stroke();
+    for (const [dx, dy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { ctx.beginPath(); ctx.arc(x + dx * r, y + dy * r, r * .62, 0, 7); ctx.globalAlpha = alpha * .35; ctx.fill(); ctx.globalAlpha = alpha; ctx.stroke(); }
+    ctx.beginPath(); ctx.arc(x, y, r * .5, 0, 7); ctx.fill(); ctx.restore();
+  }
+  function scene(ctx, sc, W, H, t, o = {}) {
+    const w = sc.world, k = fit(w, W, H, o.pad ?? 26), { a, b, f } = frameAt(sc.frames, t);
+    const L = (p, q) => p + (q - p) * f;
+    ctx.clearRect(0, 0, W, H);
+    const B = w.bounds; ctx.fillStyle = "#F5F7FD"; ctx.fillRect(k.X(B.x0), k.Y(B.y1), (B.x1 - B.x0) * k.s, (B.y1 - B.y0) * k.s);
+    ctx.fillStyle = "rgba(11,143,112,.16)"; for (const [x, y] of w.trees) { ctx.beginPath(); ctx.arc(k.X(x), k.Y(y), Math.max(1.5, 3.2 * k.s), 0, 7); ctx.fill(); }
+    // zones tinted by the drone holding them
+    w.sectors.forEach((s, i) => {
+      const h = a.sec[i]; const col = h >= 0 ? PAL[h % 8] : "#ff4d4d";
+      ctx.beginPath(); s.loop.forEach((p, n) => (n ? ctx.lineTo(k.X(p.x), k.Y(p.y)) : ctx.moveTo(k.X(p.x), k.Y(p.y)))); ctx.closePath();
+      ctx.fillStyle = col + "1c"; ctx.fill(); ctx.setLineDash([7, 6]); ctx.lineWidth = 1.5; ctx.strokeStyle = col + "aa"; ctx.stroke(); ctx.setLineDash([]);
+    });
+    const F = w.fence; ctx.lineWidth = 2; ctx.strokeStyle = "#D9A400"; ctx.setLineDash([10, 6]); ctx.strokeRect(k.X(F.x0), k.Y(F.y1), (F.x1 - F.x0) * k.s, (F.y1 - F.y0) * k.s); ctx.setLineDash([]);
+    for (const bd of w.buildings) {
+      ctx.fillStyle = "#E3E8F2"; ctx.strokeStyle = "#8F9BB8"; ctx.lineWidth = 1.5;
+      if (bd.shape === "cyl") { ctx.beginPath(); ctx.arc(k.X(bd.x), k.Y(bd.y), bd.w / 2 * k.s, 0, 7); ctx.fill(); ctx.stroke(); }
+      else { ctx.fillRect(k.X(bd.x - bd.w / 2), k.Y(bd.y + bd.h / 2), bd.w * k.s, bd.h * k.s); ctx.strokeRect(k.X(bd.x - bd.w / 2), k.Y(bd.y + bd.h / 2), bd.w * k.s, bd.h * k.s); }
+      if (o.labels && bd.w * k.s > 34) { ctx.font = "600 " + (o.fs ?? 11) + "px Inter,sans-serif"; ctx.fillStyle = "#5B6785"; ctx.textAlign = "center"; ctx.fillText(bd.name.length > 18 ? bd.name.slice(0, 17) + "…" : bd.name, k.X(bd.x), k.Y(bd.y) + 4); ctx.textAlign = "left"; }
+    }
+    // gas cloud
+    if (a.cl && a.cl.length) { ctx.fillStyle = "rgba(122,77,224,.16)"; ctx.strokeStyle = "rgba(122,77,224,.35)"; ctx.lineWidth = 1; for (const [x, y, r] of a.cl) { ctx.beginPath(); ctx.arc(k.X(x), k.Y(y), r * k.s, 0, 7); ctx.fill(); } }
+    if (sc.hz) { const px = k.X(sc.hz.x), py = k.Y(sc.hz.y), pulse = 1 + .3 * Math.sin(t * 3); ctx.beginPath(); ctx.arc(px, py, 5 * pulse, 0, 7); ctx.fillStyle = "#7A4DE0"; ctx.fill(); }
+    for (const d of w.docks) { ctx.beginPath(); ctx.arc(k.X(d.x), k.Y(d.y), 5.5, 0, 7); ctx.fillStyle = "#0b7a75"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = "#fff"; ctx.stroke(); }
+    // jobs
+    if (sc.jobs && sc.jobs.length) for (const j of sc.jobs) { ctx.strokeStyle = "rgba(11,143,112,.5)"; ctx.setLineDash([3, 4]); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(k.X(j.from.x), k.Y(j.from.y)); ctx.lineTo(k.X(j.to.x), k.Y(j.to.y)); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = "#0B8F70"; ctx.fillRect(k.X(j.from.x) - 3, k.Y(j.from.y) - 3, 6, 6); ctx.strokeStyle = "#0B8F70"; ctx.beginPath(); ctx.arc(k.X(j.to.x), k.Y(j.to.y), 4, 0, 7); ctx.stroke(); }
+    if (a.an) for (const [x, y] of a.an) { ctx.fillStyle = "#E07B00"; ctx.beginPath(); ctx.arc(k.X(x), k.Y(y), 2.6, 0, 7); ctx.fill(); }
+    if (a.pu) for (const [x, y] of a.pu) { ctx.fillStyle = "#0B8F70"; ctx.beginPath(); ctx.arc(k.X(x), k.Y(y), 4.6, 0, 7); ctx.fill(); ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5; ctx.stroke(); }
+    if (a.in) { const x = L(a.in[0], (b.in || a.in)[0]), y = L(a.in[1], (b.in || a.in)[1]), r = 5 + 3 * (1 + Math.sin(t * 6)) / 2; ctx.beginPath(); ctx.arc(k.X(x), k.Y(y), r + 5, 0, 7); ctx.strokeStyle = "rgba(220,38,38,.45)"; ctx.lineWidth = 1.5; ctx.stroke(); ctx.beginPath(); ctx.arc(k.X(x), k.Y(y), 5, 0, 7); ctx.fillStyle = "#DC2626"; ctx.fill(); }
+    // drones
+    sc.agents.forEach((ag, i) => {
+      const da = a.d[i], db = b.d[i]; if (!da) return;
+      const x = k.X(L(da[0], db[0])), y = k.Y(L(da[1], db[1])), fl = da[2], onpad = !!(fl & 2), haul = ag.role === "haul";
+      const col = haul ? "#0B8F70" : SENS[ag.sensor] ?? "#0D1233", big = (o.r ?? 5.2);
+      if (fl & 16) { const p = (Math.sin(t * 5) + 1) / 2; ctx.beginPath(); ctx.arc(x, y, big * 2.6 + p * 6, 0, 7); ctx.strokeStyle = "rgba(11,143,112," + (.7 - p * .4) + ")"; ctx.lineWidth = 2; ctx.stroke(); }
+      if (o.low && o.low === ag.id) { ctx.beginPath(); ctx.arc(x, y, big * 2.4, 0, 7); ctx.strokeStyle = "rgba(220,38,38,.75)"; ctx.lineWidth = 2; ctx.stroke(); }
+      if (haul) { ctx.save(); ctx.translate(x, y); ctx.rotate(Math.PI / 4); ctx.fillStyle = col; ctx.globalAlpha = onpad ? .4 : 1; ctx.fillRect(-big * .8, -big * .8, big * 1.6, big * 1.6); ctx.restore(); }
+      else quad(ctx, x, y, big, col, onpad ? .38 : 1);
+      if (o.ids && (o.ids.includes(ag.id))) { ctx.font = "700 12px Inter,sans-serif"; ctx.fillStyle = "#0D1233"; ctx.strokeStyle = "rgba(255,255,255,.95)"; ctx.lineWidth = 3; ctx.strokeText(ag.id, x + 9, y - 9); ctx.fillText(ag.id, x + 9, y - 9); }
+    });
+    ctx.fillStyle = "#0D1233"; ctx.fillRect(16, H - 24, 100 * k.s, 3); ctx.font = "600 11px Inter,sans-serif"; ctx.fillStyle = "#4F5666"; ctx.fillText("100 m", 16, H - 32);
+  }
+  function setup(canvas) { const dpr = Math.min(2, devicePixelRatio || 1), w = canvas.clientWidth || canvas.width / dpr, h = w * canvas.height / canvas.width; canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); const c = canvas.getContext("2d"); c.scale(dpr, dpr); return { c, W: w, H: h }; }
+
+  /* ---------- parallax ---------- */
+  const px = [...document.querySelectorAll("[data-p]")];
+  function parallax() {
+    if (reduce) return;
+    const vh = innerHeight;
+    for (const el of px) {
+      const host = el.closest("section") || el.parentElement, r = host.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      const k = +el.dataset.p; el.style.transform = "translate3d(0," + (-r.top * k).toFixed(1) + "px,0)";
+    }
+  }
+
+  /* ---------- init after data ---------- */
+  const dataP = fetch("data.json").then((r) => r.json());
+  const loadP = new Promise((res) => (document.readyState === "complete" ? res() : addEventListener("load", res)));
+  QHero.preloader(Promise.all([dataP.catch(() => 0), loadP, document.fonts ? document.fonts.ready.catch(() => 0) : 0]));
+  dataP.then((D) => {
+    DATA = D;
+    // queen: scroll scrubbed
+    { const R = D.relief, cv = document.getElementById("stage"), { c, W, H } = setup(cv), sec = document.getElementById("queen"), steps = [...document.querySelectorAll("#steps .step")], dots = [...document.querySelectorAll("#dots i")];
+      const clock = document.getElementById("clock"), b2 = document.getElementById("b2"), b1 = document.getElementById("b1"), bb2 = document.getElementById("bb2"), bb1 = document.getElementById("bb1"), idx = (id) => R.agents.findIndex((a) => a.id === id);
+      const WH = 138.6, a0 = R.a, b0 = R.b; let last = -1;
+      const upd = () => {
+        const r = sec.getBoundingClientRect(), p = clamp(-r.top / (r.height - innerHeight), 0, 1), t = a0 + p * (b0 - a0);
+        scene(c, R, W, H, t, { labels: true, ids: ["D1", "D2"], low: p > .28 && p < .52 ? "D2" : null, r: 6.2, pad: 34 });
+        const hh = 21 + t / 3600, m = Math.floor((hh % 1) * 60); clock.textContent = Math.floor(hh) + ":" + String(m).padStart(2, "0");
+        const fa = frameAt(R.frames, t), v2 = Math.round(100 * fa.a.d[idx("D2")][3] / WH), v1 = Math.round(100 * fa.a.d[idx("D1")][3] / WH);
+        b2.textContent = v2 + "%"; bb2.style.width = v2 + "%"; b1.textContent = v1 + "%"; bb1.style.width = v1 + "%"; bb2.style.background = v2 < 45 ? "#DC2626" : "#0B8F70";
+        const s = p < .27 ? 0 : p < .5 ? 1 : p < .62 ? 2 : 3;
+        if (s !== last) { steps.forEach((e, i) => e.classList.toggle("on", i === s)); dots.forEach((e, i) => e.classList.toggle("on", i <= s)); last = s; }
+      };
+      addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); upd();
+    }
+
+    // rehearsals
+    { const P = D.p02, host = document.getElementById("cards"), esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+      const names = { night: "A night intruder", fog: "The same intruder at dawn, in fog", hazard: "A gas leak at the outlet valve of tank 2", fault: "Feed pump 2 starts to overheat", gusts: "Three hours of gusty weather at night", power: "A power cut for an hour and a half", carry: "An urgent delivery to the tank farm" };
+      const says = { night: "Stopped before they reached the control room.", fog: "Stopped, even with fog hiding the ground.", fault: "Reported 20 minutes before the machine would have failed.", gusts: "94% of the zones stayed watched through it.", power: "The two riskiest zones stayed watched 73% and 75% of the time through the cut, and the plan rides out 30 minutes with every zone watched.", carry: "Delivered in 39 seconds, against a limit of 90." };
+      let h = "";
+      for (const s of P.scen) {
+        if (s.id === "hazard") h += `<div class="rc wide"><span class="tag fix">FAILED, THEN FIXED</span><h3>${names.hazard}, wind south-west</h3><p>The worst case on this site. She tried it two ways.</p><div class="row"><div class="box a"><b>First attempt:</b> send a drone to confirm the alarm, then call people out. Too slow: the cloud reached people before the order.</div><div class="arr">→</div><div class="box b"><b>She changed the plan:</b> call the fire team and move people at the first alarm. Result: everyone the cloud reached had been told 32 and 56 seconds ahead, and no drone entered the cloud. The price: a false alarm turns out the fire team.</div></div></div>`;
+        else h += `<div class="rc"><span class="tag">✓ HOLDS</span><h3>${names[s.id]}</h3><p>${says[s.id]}</p></div>`;
+      }
+      host.innerHTML = h;
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add("in"), (+e.target.dataset.d || 0)); io.unobserve(e.target); } }), { threshold: .2 });
+      [...host.children].forEach((e, i) => { e.dataset.d = (i % 2) * 120; io.observe(e); });
+    }
+
+    // missions
+    { const M = [
+        { k: "fog", tag: "Estate", title: "A night intruder, in fog", text: "Someone climbs the fence before dawn. A drone confirms it is a person, she calls the guard, and thermal drones, which see furthest in fog, take over the zones.", nums: [["22 s", "from the climb to being seen"], ["2:26", "from the climb to the guard reaching them"]], speed: 6 },
+        { k: "gas", tag: "Plant", title: "A gas leak at a tank valve", text: "The leak starts at tank 2 with the wind carrying it towards the control room and the warehouse. She calls people out at the first alarm and keeps every drone out of the cloud.", nums: [["3 s", "from leak to alarm"], ["0 s", "of drones in the cloud"]], speed: 6 },
+        { k: "run", tag: "Logistics", title: "A hospital campus medicine run", text: "Eight light parcels from the pharmacy to three wards. Carrier drones go out and back, returning to charge between loads.", nums: [["8 of 8", "loads delivered"], ["4:22", "against a 7:00 limit"]], speed: 8 },
+      ];
+      const host = document.getElementById("mgrid");
+      host.innerHTML = M.map((m) => `<article class="mc"><div class="view"><canvas width="720" height="500" data-k="${m.k}"></canvas><span class="tag">${m.tag}</span><span class="clock">0:00</span></div><div class="body"><h3>${m.title}</h3><p>${m.text}</p><div class="nums">${m.nums.map((n) => `<div><b>${n[0]}</b><span>${n[1]}</span></div>`).join("")}</div><a class="more" href="#missions">Open this mission →</a></div></article>`).join("");
+      host.querySelectorAll("canvas").forEach((cv, i) => {
+        const m = M[i], sc = D[m.k], { c, W, H } = setup(cv), clk = cv.parentElement.querySelector(".clock"); let on = false, t0 = performance.now();
+        const frame = (now) => {
+          if (on) { const span = sc.b - sc.a, e = reduce ? span * .5 : ((now - t0) / 1000 * m.speed) % (span + 6), t = sc.a + Math.min(e, span); scene(c, sc, W, H, t, { r: 5, pad: 18, labels: m.k !== "run", fs: 9.5, ids: [] }); const s = Math.floor(t - sc.a); clk.textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+          requestAnimationFrame(frame);
+        };
+        scene(c, sc, W, H, sc.a + (sc.b - sc.a) * .45, { r: 5, pad: 18, labels: m.k !== "run", fs: 9.5 });
+        new IntersectionObserver((es) => { on = es[0].isIntersecting; if (on) t0 = performance.now(); }, { threshold: .25 }).observe(cv);
+        requestAnimationFrame(frame);
+      });
+    }
+    parallax();
+  });
+  addEventListener("scroll", () => requestAnimationFrame(parallax), { passive: true }); parallax();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About · Project Q</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+.ahero{padding:170px 0 90px;position:relative;overflow:hidden}
+.ahero h1{font-size:clamp(44px,7vw,92px);font-weight:800;letter-spacing:-3.5px;line-height:.98;color:var(--navy);max-width:900px}
+.ahero h1 em{font-style:normal;color:var(--mid)}
+.ahero .mk{position:absolute;right:-6vw;top:60px;width:min(560px,44vw);opacity:.9;pointer-events:none}
+.person{padding:100px 0;border-top:1px solid var(--line)}
+.pgrid{display:grid;grid-template-columns:360px 1fr;gap:64px;align-items:start}
+.side{position:sticky;top:100px}
+.side img.ph{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:22px;box-shadow:0 30px 80px rgba(22,31,92,.25)}
+.idc{margin-top:16px;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px 20px}
+.idc b{display:block;font-size:18px;letter-spacing:-.3px;line-height:1.25}
+.idc .role{display:block;margin:6px 0 10px;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#B07A00}
+.idc small{display:block;font-size:13px;line-height:1.5;color:var(--mute)}
+.idc a.btn{margin-top:14px;padding:9px 16px;font-size:13px}
+.story h2{font-size:clamp(30px,3.8vw,48px);margin-bottom:26px}
+.story p{font-size:18px;line-height:1.65;color:var(--mute);margin-top:18px;max-width:680px}
+.story p strong{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px;max-width:720px}
+.stats div{background:var(--tint);border:1.5px solid var(--line);border-radius:16px;padding:16px 16px 14px}
+.stats b{display:block;font-size:30px;font-weight:800;letter-spacing:-1px;color:var(--navy);line-height:1}
+.stats span{display:block;font-size:12.5px;line-height:1.35;color:var(--mute);margin-top:6px}
+.pr{display:grid;gap:12px;margin-top:34px;max-width:720px}
+.pr div{background:#fff;border:1.5px solid var(--line);border-left:4px solid #F2A900;border-radius:16px;padding:18px 22px}
+.pr b{display:block;font-size:17px;margin-bottom:2px}.pr i{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.pr p{margin:0;font-size:15px;line-height:1.55}
+.how{padding:110px 0}
+.how .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.how .cols div{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:26px}
+.how .cols b{display:block;font-size:20px;letter-spacing:-.4px;margin-bottom:8px}
+.how .cols p{font-size:15.5px;line-height:1.55;color:var(--mute)}
+.where{padding:110px 0}
+.where .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.where .c{border:1.5px solid var(--line);border-radius:20px;padding:28px;background:#fff}
+.where .c.next{border-color:var(--blue);box-shadow:0 20px 60px rgba(42,63,158,.12)}
+.where .c i{display:block;font-style:normal;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.where .c.not i{color:var(--warn)}
+.where .c b{display:block;font-size:22px;letter-spacing:-.5px;margin-bottom:10px}
+.where .c p{font-size:15.5px;line-height:1.55;color:var(--mute)}
+.cta{text-align:center;padding:110px 0 90px;position:relative;overflow:hidden}
+.cta h2{font-size:clamp(38px,6vw,76px);letter-spacing:-3px;color:var(--navy)}
+@media (max-width:900px){.pgrid,.how .cols,.where .cols{grid-template-columns:1fr}.side{position:static;max-width:340px}.stats{grid-template-columns:1fr 1fr}.ahero .mk{opacity:.18}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="index.html"><img src="img/lockup.svg" alt="Project Q"></a>
+  <div class="links"><a href="index.html#queen">The queen</a><a href="index.html#rehearse">Rehearsal</a><a href="index.html#missions">Missions</a><a href="index.html#drones">Your drones</a><a href="index.html#site">Your site</a><a href="about.html" style="color:var(--ink)">About</a></div>
+  <a class="btn pri" href="#contact">Talk to us</a>
+</nav>
+
+<section class="ahero honey">
+  <img class="mk" src="img/mark.svg" alt="">
+  <div class="wrap">
+    <div class="eyebrow">About</div>
+    <h1>The people behind <em>the queen.</em></h1>
+    <p class="lead">An aviator who has spent a career deciding when to fly, hold or land, and an AI builder who has spent twenty-six years making businesses see what is going on. Project Q is what they build together.</p>
+  </div>
+</section>
+
+<section class="person" id="rohinton"><div class="wrap"><div class="pgrid">
+  <div class="side">
+    <img class="ph" src="img/rohinton.jpg" alt="Wing Commander Rohinton J. Darukhanawala (Retd.)">
+    <div class="idc"><b>Wing Commander Rohinton J. Darukhanawala (Retd.)</b><span class="role">Flight and safety</span><small>Indian Air Force · Air India Captain · Oman Air · FlightSafety International</small></div>
+  </div>
+  <div class="story">
+    <div class="eyebrow">Flight and safety</div>
+    <h2>A career spent deciding when to fly, hold or land.</h2>
+    <p>Rohinton spent decades at altitudes where the margin for error is measured in seconds. About <strong>sixteen years in the Indian Air Force</strong>, retiring as a Wing Commander, gave him the precision, composure and situational awareness that no classroom can teach.</p>
+    <p>He then flew commercially: roughly <strong>twenty years with Air India</strong>, as a Captain, and a couple of years with <strong>Oman Air</strong>. After that came about nine to ten years as an instructor at <strong>FlightSafety International</strong>, passing hard-won operational discipline on to the next generation of aviators.</p>
+    <p>On Project Q he brings the judgement on <strong>when a drone should fly, hold or land</strong>, and the habit of rehearsing everything before it leaves the ground.</p>
+    <div class="stats">
+      <div><b>≈16</b><span>years in the Indian Air Force</span></div>
+      <div><b>≈20</b><span>years as an Air India Captain</span></div>
+      <div><b>≈2</b><span>years with Oman Air</span></div>
+      <div><b>≈10</b><span>years instructing at FlightSafety International</span></div>
+    </div>
+    <div class="pr">
+      <div><i>Discipline</i><b>Rehearse before you fly</b><p>In aviation a checklist is not bureaucracy; it is the difference between a good outcome and a great one. The queen rehearses every plan against an intruder, fog, a gas leak, a power cut, before any drone leaves its pad.</p></div>
+      <div><i>Attention to detail</i><b>Every decision has a reason</b><p>What you miss matters more than what you catch. Every order the queen gives is logged with its reason in plain words, so a flight can be reviewed afterwards, line by line.</p></div>
+      <div><i>Calm under pressure</i><b>A person can always take over</b><p>Composure is the ability to think clearly when the pressure is highest. A human pilot can take over at any moment, and the drone obeys the pilot, not the queen.</p></div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="person light honey" id="nevil"><div class="wrap"><div class="pgrid">
+  <div class="side">
+    <img class="ph" src="img/nevil.jpg" alt="Nevil Darukhanawala" style="object-position:50% 22%">
+    <div class="idc"><b>Nevil Darukhanawala</b><span class="role">The queen</span><small>Founder, Project Q · Founder &amp; CEO, StartupAI Advantage<br>Mumbai · 26 years building businesses</small><a class="btn sec" href="#">LinkedIn</a></div>
+  </div>
+  <div class="story">
+    <div class="eyebrow">The queen</div>
+    <h2>Five businesses. 26 years. Mumbai.</h2>
+    <p>Nevil has built businesses for twenty-six years, and worked closely with <strong>over a hundred brands</strong> and their leadership teams along the way. What he kept seeing, in every engagement, was the same structural problem: smart, experienced people making critical decisions without a connected picture of their own business.</p>
+    <p>It was not a management failure. It was a <strong>visibility failure</strong>, and he went looking for the system that answered it.</p>
+    <p>Project Q asks the same question about land: who is watching your site at 3 a.m.? Nevil builds the <strong>AI framework behind every decision the queen makes</strong>: how she reads a site, sizes a fleet, rehearses the bad days, and explains herself.</p>
+    <div class="pr">
+      <div><i>Simulation first</i><b>Prove the brain before the hardware</b><p>Everything on this site was run in a simulator, and we say so every time. Real aircraft come next, not before.</p></div>
+      <div><i>Honest numbers</i><b>Every claim has a source</b><p>When a rehearsal fails, she says so and says what would fix it, even when the answer is not more drones.</p></div>
+      <div><i>Built to be used</i><b>AI that does real work</b><p>Not a demo of AI, but a decision-maker with a logbook, a chain of command and a person who can overrule her.</p></div>
+    </div>
+  </div>
+</div></div></section>
+
+<section class="how"><div class="wrap">
+  <div class="eyebrow">How we work</div><h2>Three rules we hold ourselves to.</h2>
+  <div class="cols">
+    <div><b>Say what is simulated</b><p>Every page, every number. If it has not flown on a real aircraft, we do not imply it has.</p></div>
+    <div><b>A human is in command</b><p>The queen advises and directs; the pilot and the autopilot's own failsafes always have the last word.</p></div>
+    <div><b>Show the reasons</b><p>Plans, rehearsals and decisions come with the reason behind them, in words a site manager can read.</p></div>
+  </div>
+</div></section>
+
+<section class="where light honey"><div class="wrap">
+  <div class="eyebrow">Where we are</div><h2>What is proven, what is not, and what comes next.</h2>
+  <div class="cols">
+    <div class="c"><i>Done, in simulation</i><b>The brain</b><p>28 sample sites across estates, plants and logistics yards, with 154 rehearsals run against them, 135 passed, and every failure listed with what would fix it. Her live orders have been flown on a simulated autopilot, with position and battery coming back.</p></div>
+    <div class="c not"><i>Not yet done</i><b>The real world</b><p>Real aircraft, real wind and radio links, and real camera detections. Everything you have seen on this site is simulation.</p></div>
+    <div class="c next"><i>Next</i><b>A pilot on a real site</b><p>Certified, Indian-made drones on a real property, with the queen deciding and a safety pilot able to take over at any moment.</p></div>
+  </div>
+</div></section>
+
+<section class="cta honey" id="contact"><div class="wrap">
+  <div class="eyebrow" style="justify-content:center">Next step</div>
+  <h2>Let's put the queen on your site.</h2>
+  <p class="lead" style="margin:22px auto 0">Send us a site plan or an address, and your three biggest worries. We will come back with a fleet, pad locations and the rehearsals she ran.</p>
+  <div style="margin-top:34px"><a class="btn pri" href="#contact">[Contact details: name · email · phone]</a></div>
+</div></section>
+<footer><div class="wrap"><div><img src="img/mark.svg" alt="">Project Q · a queen-led drone fleet</div><div>© 2026 Project Q</div></div></footer>
+</body>
+</html>
