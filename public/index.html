@@ -12,7 +12,7 @@
 <div id="pre"><canvas id="preCv" aria-label="Animated swarm of 57 drones forming the Project Q mark"></canvas><button id="skip">Skip</button><div class="ps"><b id="preSt">Waking the queen</b><div class="bar"><i id="preBar"></i></div></div></div>
 <nav>
   <a class="brand" href="index.html"><img src="img/lockup.svg" alt="Project Q"></a>
-  <div class="links"><a href="#queen">The queen</a><a href="#rehearse">Rehearsal</a><a href="#missions">Missions</a><a href="#drones">Your drones</a><a href="#site">Your site</a><a href="about.html">About</a></div>
+  <div class="links"><a href="#queen">The queen</a><a href="#rehearse">Rehearsal</a><a href="#control">Control room</a><a href="#missions">Missions</a><a href="#drones">Your drones</a><a href="#site">Your site</a><a href="about.html">About</a></div>
   <a class="btn pri" href="#site">See it on your site</a>
 </nav>
 
@@ -80,6 +80,53 @@
       <div class="bs"><b>135<s>/154</s></b><span>rehearsals passed across all 28. The failures are listed openly, with what would fix them.</span></div>
       <div class="bs"><b><s>81%</s>95%</b><span>of cases she had never seen passed, before and after she trained on her own failures.</span></div>
     </div>
+  </div>
+</section>
+
+
+<!-- CONTROL ROOM -->
+<section id="control" class="pad">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">The control room</div><h2>Watch her think.</h2></div>
+      <p class="lead" style="margin:0">Every mission opens into the same close-up view: the drones in 3D over the real shape of the land on the left, and the queen's own reasoning on the right, one decision at a time, with the reason.</p>
+    </div>
+    <div class="ctl">
+      <div class="frame">
+        <div class="fbar"><i></i><i></i><i></i><span>Project Q · Logistics · L-05 · Big yard on a hillside · Watch</span></div>
+        <div class="fimg" id="fimg">
+          <img id="crimg" src="img/cr-chase.jpg" alt="The Watch view of a simulated hillside yard: 3D terrain with a drone, the queen's decision panel, the delivery plan and the camera controls" width="1800" height="842">
+          <b class="pin" style="left:70.8%;top:14%">1</b><b class="pin" style="left:70.8%;top:35%">2</b><b class="pin" style="left:2%;top:73%">3</b><b class="pin" style="left:42%;top:92%">4</b>
+        </div>
+        <div class="cams" role="tablist" aria-label="Camera"><span>Camera</span>
+          <button class="on" data-c="chase">Chase</button><button data-c="wide">Wide</button><button data-c="side">Side</button><button data-c="top">Top</button>
+        </div>
+      </div>
+      <ol class="notes">
+        <li><b>What she is deciding right now.</b> Here she has found a sack too heavy for one hauler and sends two together. The reason is written beside the decision.</li>
+        <li><b>The plan, live.</b> How many loads are delivered, how many are on the way, and a log of everything she has done so far.</li>
+        <li><b>The drone's own readouts.</b> Height above the ground, climb rate and battery, for the drone you are following.</li>
+        <li><b>Your camera.</b> Wide, chase, side, free and top, with the hill height stretched so slopes are easy to see. Replay at up to 240 times speed.</li>
+      </ol>
+    </div>
+    <p class="cap">A real screenshot from the Project Q simulator, mission L-05 &ldquo;Big yard on a hillside&rdquo;, a training mission. Everything shown is simulated.</p>
+  </div>
+</section>
+
+<!-- TERRAIN -->
+<section id="terrain" class="light pad">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Terrain</div><h2>She reads the land before she plans.</h2></div>
+      <p class="lead" style="margin:0">Before any plan, she works out the height of every part of the site: where the hills are, how steep they get, and where a drone can safely land. Then she routes around what she finds.</p>
+    </div>
+    <div class="tmaps"><img src="img/terrain-maps.jpg" alt="Left: a shaded height map of a hillside yard with contour lines and charging pads. Right: a map of where a drone can land, green flat, red steep" loading="lazy" width="2360" height="1114"></div>
+    <div class="tcols">
+      <div><h3>Heights, then landing spots</h3><p>Shading and contours show every hill. The second map colours the ground by slope, so charging pads go on flat ground and never on the red.</p></div>
+      <div><h3>She flies the land, not a flat line</h3><p>The teal line is her route, kept at a steady height above the ground. The dashed red line is what a flat plan would do, and it would hit the hill.</p></div>
+    </div>
+    <div class="tclimb"><img src="img/terrain-climb.jpg" alt="A route profile: the drone's path rises and falls with the hill, while a flat plan stays low" loading="lazy" width="2360" height="430"></div>
+    <p class="cap">Real screens from the simulator's Terrain tab for L-05, a made-up training site. The land is invented, and the charge spent on slopes is an assumption until it is flown for real.</p>
   </div>
 </section>
 
@@ -307,6 +354,8 @@
   });
   addEventListener("scroll", () => requestAnimationFrame(parallax), { passive: true }); parallax();
 })();
+
+(function(){var im=document.getElementById("crimg");document.querySelectorAll(".cams button").forEach(function(b){b.onclick=function(){document.querySelectorAll(".cams button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");im.src="img/cr-"+b.dataset.c+".jpg"}});["wide","side","top"].forEach(function(n){new Image().src="img/cr-"+n+".jpg"})})();
 </script>
 </body>
 </html>
